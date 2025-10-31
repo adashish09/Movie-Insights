@@ -1,0 +1,1001 @@
+title,year,genre,rating,votes,director,main_cast,budget,runtime
+Movie 1,1979,Family,6.0,644347,Christopher Nolan,"Actor 103, Actor 112, Actor 10, Actor 152",215212230,92
+Movie 2,2005,Horror,8.4,2824996,Steven Spielberg,"Actor 45, Actor 97",97176039,207
+Movie 3,2005,Action,8.4,4897084,Ron Howard,"Actor 42, Actor 175, Actor 110",184189008,92
+Movie 4,2016,Action,6.8,2046780,Ron Howard,"Actor 54, Actor 39, Actor 63",28620406,149
+Movie 5,1986,Documentary,5.6,3512064,Joss Whedon,"Actor 91, Actor 125, Actor 164, Actor 8",207726456,83
+Movie 6,1998,History,8.3,4987561,Clint Eastwood,"Actor 149, Actor 73, Actor 35, Actor 28",44070837,156
+Movie 7,1972,History,9.2,55053,James Cameron,"Actor 169, Actor 197, Actor 27",284802120,200
+Movie 8,1979,Horror,7.0,798547,Wes Anderson,"Actor 45, Actor 93",158758930,138
+Movie 9,2011,Drama,8.0,4857055,Wes Anderson,"Actor 124, Actor 131, Actor 80",69835458,192
+Movie 10,2004,Western,6.4,251304,Ridley Scott,"Actor 169, Actor 89, Actor 37",49662617,120
+Movie 11,2003,Action,6.1,937102,Clint Eastwood,"Actor 200, Actor 150, Actor 145, Actor 142, Actor 7",63735162,96
+Movie 12,1979,Mystery,9.0,1843474,Quentin Tarantino,"Actor 147, Actor 153, Actor 75, Actor 85, Actor 119",206547779,186
+Movie 13,1990,War,7.3,3001532,Christopher Nolan,"Actor 5, Actor 168, Actor 151",231853774,178
+Movie 14,2022,Documentary,7.4,1708069,Ridley Scott,"Actor 127, Actor 144, Actor 190, Actor 80, Actor 67",231773122,163
+Movie 15,2013,Sport,6.5,4534111,Steven Spielberg,"Actor 4, Actor 70",210439758,121
+Movie 16,2015,Horror,5.8,1486373,Steven Spielberg,"Actor 51, Actor 94, Actor 196, Actor 95",37114177,158
+Movie 17,1979,Comedy,6.5,4432127,Francis Ford Coppola,"Actor 121, Actor 29, Actor 49",152490539,117
+Movie 18,1975,Sci-Fi,9.4,577676,Guy Ritchie,"Actor 60, Actor 58",204870652,165
+Movie 19,1986,Western,8.8,611202,James Cameron,"Actor 28, Actor 43, Actor 36",169040081,112
+Movie 20,1992,Sci-Fi,5.1,1581506,David Fincher,"Actor 54, Actor 114, Actor 74",131203495,160
+Movie 21,1980,Action,6.1,3338823,Guy Ritchie,"Actor 46, Actor 186, Actor 62",230178040,217
+Movie 22,1983,War,7.7,3274225,Francis Ford Coppola,"Actor 5, Actor 47, Actor 66, Actor 147",113639133,85
+Movie 23,2001,Adventure,5.8,3914471,Quentin Tarantino,"Actor 168, Actor 125",256803541,185
+Movie 24,2021,Documentary,6.7,2603413,Wes Anderson,"Actor 66, Actor 85, Actor 81, Actor 131, Actor 41",193066344,115
+Movie 25,1994,Animation,8.3,3550075,Quentin Tarantino,"Actor 92, Actor 51, Actor 70, Actor 95",152644858,142
+Movie 26,2011,Crime,5.9,848191,Christopher Nolan,"Actor 145, Actor 66, Actor 7",293527001,97
+Movie 27,1980,Crime,9.0,2031147,Martin Scorsese,"Actor 112, Actor 156, Actor 24, Actor 168, Actor 195",64194346,127
+Movie 28,2010,Sport,9.4,382698,Quentin Tarantino,"Actor 163, Actor 179, Actor 18, Actor 125, Actor 171",247743238,190
+Movie 29,2008,Action,7.4,4101389,Ron Howard,"Actor 200, Actor 15, Actor 19, Actor 62, Actor 16",91240363,193
+Movie 30,1976,Family,9.4,2043055,Guy Ritchie,"Actor 152, Actor 145, Actor 21",206815389,160
+Movie 31,2008,Animation,7.5,3180260,Clint Eastwood,"Actor 173, Actor 106, Actor 140, Actor 16, Actor 54",97071665,189
+Movie 32,2003,Drama,8.9,383745,James Cameron,"Actor 59, Actor 28, Actor 71, Actor 176",42054302,213
+Movie 33,2021,Sci-Fi,6.8,1072518,Peter Jackson,"Actor 179, Actor 88",129050472,220
+Movie 34,1976,Western,5.8,3495343,Joss Whedon,"Actor 189, Actor 151, Actor 93",200942175,93
+Movie 35,2000,Crime,6.9,3053373,Ron Howard,"Actor 49, Actor 123, Actor 95, Actor 115",208882923,205
+Movie 36,2019,History,8.1,4635406,Christopher Nolan,"Actor 73, Actor 143, Actor 99, Actor 151",125412052,108
+Movie 37,2024,Family,6.3,2597888,Quentin Tarantino,"Actor 36, Actor 108, Actor 32, Actor 163, Actor 41",213649942,155
+Movie 38,1970,Adventure,7.1,2379724,Peter Jackson,"Actor 170, Actor 37, Actor 144",274024911,117
+Movie 39,2013,Comedy,7.8,3666645,Joss Whedon,"Actor 134, Actor 112, Actor 23",25963669,121
+Movie 40,1983,Horror,9.3,4896845,Francis Ford Coppola,"Actor 186, Actor 86, Actor 17",140182196,146
+Movie 41,2023,Drama,9.0,3614845,Joss Whedon,"Actor 116, Actor 137, Actor 24, Actor 11, Actor 122",237848304,197
+Movie 42,1993,Documentary,5.2,1068681,Wes Anderson,"Actor 76, Actor 174, Actor 185, Actor 92, Actor 175",34140820,134
+Movie 43,1972,Crime,7.0,1388532,David Fincher,"Actor 151, Actor 164",242739996,134
+Movie 44,1978,Comedy,8.5,194120,Guy Ritchie,"Actor 188, Actor 147",170946848,190
+Movie 45,1976,Romance,5.2,2892397,Clint Eastwood,"Actor 26, Actor 58, Actor 76",108127129,130
+Movie 46,1990,Crime,6.9,665990,Christopher Nolan,"Actor 135, Actor 47, Actor 198, Actor 173",163460947,166
+Movie 47,1995,Mystery,6.1,1844156,Ridley Scott,"Actor 69, Actor 97, Actor 162",140590291,107
+Movie 48,2024,War,5.7,415173,Clint Eastwood,"Actor 114, Actor 25",123201287,117
+Movie 49,1986,Thriller,9.1,1758411,James Cameron,"Actor 83, Actor 154, Actor 65, Actor 109, Actor 99",76777928,181
+Movie 50,1989,Adventure,7.3,1283672,Quentin Tarantino,"Actor 123, Actor 26, Actor 34",229855859,94
+Movie 51,2019,Mystery,8.2,3532701,Martin Scorsese,"Actor 109, Actor 194, Actor 37, Actor 19",218934435,142
+Movie 52,2001,Music,5.4,200004,Quentin Tarantino,"Actor 39, Actor 96, Actor 55",272129024,133
+Movie 53,2004,Music,6.7,1029679,Quentin Tarantino,"Actor 99, Actor 89",138638538,134
+Movie 54,1979,Action,5.6,4230155,David Fincher,"Actor 144, Actor 61, Actor 147, Actor 120, Actor 114",199145419,116
+Movie 55,2023,Comedy,6.6,727666,James Cameron,"Actor 190, Actor 139, Actor 18, Actor 136, Actor 36",245530847,91
+Movie 56,1996,Adventure,9.4,2624564,Peter Jackson,"Actor 169, Actor 37, Actor 90",114860071,165
+Movie 57,1984,Mystery,5.3,306956,Ridley Scott,"Actor 13, Actor 58, Actor 192, Actor 60, Actor 168",230870447,201
+Movie 58,2004,Family,7.3,1228286,Peter Jackson,"Actor 145, Actor 37, Actor 144",238018057,136
+Movie 59,1972,Sport,5.3,678660,James Cameron,"Actor 136, Actor 12, Actor 58, Actor 171, Actor 180",27637194,134
+Movie 60,1994,Sci-Fi,9.0,434538,Guy Ritchie,"Actor 178, Actor 171, Actor 119, Actor 114",283211769,121
+Movie 61,1982,Music,5.8,1212979,Ridley Scott,"Actor 153, Actor 55, Actor 162, Actor 142",284581334,205
+Movie 62,1989,Documentary,6.3,3916209,Guy Ritchie,"Actor 92, Actor 46, Actor 14, Actor 135, Actor 194",187526945,103
+Movie 63,1997,Sport,6.4,2168390,Wes Anderson,"Actor 96, Actor 2, Actor 41, Actor 138",21871940,180
+Movie 64,1995,Mystery,7.2,3394268,Guy Ritchie,"Actor 141, Actor 62, Actor 47, Actor 14, Actor 88",67056505,172
+Movie 65,1992,Western,5.6,1210169,Tim Burton,"Actor 62, Actor 76",60823600,117
+Movie 66,2022,Fantasy,8.9,4648781,Christopher Nolan,"Actor 52, Actor 31, Actor 121, Actor 88",40656125,131
+Movie 67,1995,Thriller,5.2,3247450,Quentin Tarantino,"Actor 97, Actor 175, Actor 62",1935936,217
+Movie 68,1978,Mystery,6.4,2946956,Peter Jackson,"Actor 81, Actor 112, Actor 8",195068974,204
+Movie 69,1980,Mystery,7.8,4296283,Steven Spielberg,"Actor 63, Actor 148, Actor 24, Actor 154",12819792,107
+Movie 70,1975,Western,6.0,1008487,James Cameron,"Actor 66, Actor 76, Actor 159, Actor 81, Actor 169",66135121,182
+Movie 71,1984,Documentary,6.1,3840410,Martin Scorsese,"Actor 100, Actor 147, Actor 104",33308653,123
+Movie 72,2015,Action,8.1,3729991,David Fincher,"Actor 143, Actor 155, Actor 25, Actor 183, Actor 181",169761302,166
+Movie 73,1993,Action,6.9,737971,Tim Burton,"Actor 98, Actor 181, Actor 93",200721563,128
+Movie 74,1972,Romance,9.0,1997757,Clint Eastwood,"Actor 125, Actor 17, Actor 168, Actor 180",28554883,163
+Movie 75,1982,Romance,8.7,4592364,Ron Howard,"Actor 128, Actor 164, Actor 104, Actor 75",269375580,138
+Movie 76,2011,Crime,8.9,2790828,Joss Whedon,"Actor 173, Actor 196, Actor 160",24882308,149
+Movie 77,1975,Family,7.2,2083215,Ron Howard,"Actor 178, Actor 61, Actor 75",194308169,170
+Movie 78,1978,Fantasy,5.8,3818186,Ron Howard,"Actor 80, Actor 57, Actor 135, Actor 183, Actor 133",186854492,213
+Movie 79,1973,Sport,8.9,4900901,Joss Whedon,"Actor 163, Actor 17",108258233,85
+Movie 80,1971,Music,8.7,3469340,Joss Whedon,"Actor 4, Actor 16",214508747,97
+Movie 81,2008,Documentary,7.5,1851251,Christopher Nolan,"Actor 77, Actor 150",83294568,91
+Movie 82,1972,Fantasy,6.4,2151099,Steven Spielberg,"Actor 91, Actor 147, Actor 141",75040101,191
+Movie 83,1976,Documentary,5.8,1197588,Martin Scorsese,"Actor 149, Actor 88",184017200,92
+Movie 84,1970,Crime,9.5,2276615,Steven Spielberg,"Actor 127, Actor 160",115996189,183
+Movie 85,2015,Mystery,5.6,919079,Ron Howard,"Actor 101, Actor 182, Actor 36, Actor 186",121752337,163
+Movie 86,1973,Romance,5.3,831775,David Fincher,"Actor 84, Actor 43, Actor 191",162789068,99
+Movie 87,1988,Romance,5.7,586231,Wes Anderson,"Actor 36, Actor 154, Actor 108, Actor 198",41460446,98
+Movie 88,1996,War,6.8,1915377,Guy Ritchie,"Actor 61, Actor 154, Actor 52",243040302,170
+Movie 89,2024,Crime,8.0,1944944,David Fincher,"Actor 175, Actor 192, Actor 112",17518199,94
+Movie 90,1986,War,6.9,2606105,Ron Howard,"Actor 183, Actor 103",109987051,81
+Movie 91,1980,Comedy,9.2,3685811,Tim Burton,"Actor 184, Actor 75, Actor 100, Actor 186, Actor 153",140667658,155
+Movie 92,2006,Animation,9.3,74433,David Fincher,"Actor 48, Actor 189, Actor 118",138688025,160
+Movie 93,1973,War,7.5,4552625,Peter Jackson,"Actor 30, Actor 164, Actor 54",68451559,110
+Movie 94,1998,Documentary,8.3,2456144,Steven Spielberg,"Actor 118, Actor 91, Actor 171, Actor 128, Actor 94",88586218,113
+Movie 95,1997,War,9.3,3926648,Francis Ford Coppola,"Actor 173, Actor 49, Actor 128, Actor 51",25909765,173
+Movie 96,1978,Sci-Fi,7.7,3587101,Francis Ford Coppola,"Actor 101, Actor 165, Actor 120, Actor 117",68489082,141
+Movie 97,2024,Sci-Fi,7.9,3473628,David Fincher,"Actor 70, Actor 22, Actor 133, Actor 52, Actor 158",219125757,205
+Movie 98,2009,Sci-Fi,8.5,4247078,Guy Ritchie,"Actor 106, Actor 14, Actor 55",194642601,113
+Movie 99,1983,Romance,5.7,4964227,Christopher Nolan,"Actor 53, Actor 159, Actor 122, Actor 33, Actor 176",235277783,112
+Movie 100,2025,Fantasy,9.5,921863,Wes Anderson,"Actor 84, Actor 24",174620977,130
+Movie 101,1997,Documentary,7.6,4200174,Steven Spielberg,"Actor 67, Actor 31",218723444,218
+Movie 102,1974,History,9.4,3220550,David Fincher,"Actor 192, Actor 107, Actor 85, Actor 179, Actor 96",232058071,210
+Movie 103,1985,Drama,5.9,2807465,Joss Whedon,"Actor 28, Actor 3, Actor 93, Actor 30, Actor 49",269649700,152
+Movie 104,2022,Adventure,9.4,3474568,Ron Howard,"Actor 117, Actor 115, Actor 45, Actor 67",101441783,99
+Movie 105,1983,Comedy,7.3,1948812,Christopher Nolan,"Actor 192, Actor 148",284252783,87
+Movie 106,1974,Thriller,6.1,1685742,Steven Spielberg,"Actor 100, Actor 68, Actor 46, Actor 112, Actor 158",32034052,220
+Movie 107,1987,Drama,9.4,3965589,Wes Anderson,"Actor 147, Actor 127, Actor 176",290783903,130
+Movie 108,2002,Comedy,9.1,1073136,Ridley Scott,"Actor 43, Actor 135, Actor 85",238811522,93
+Movie 109,2011,Sci-Fi,7.9,1170579,Christopher Nolan,"Actor 149, Actor 71, Actor 66",147436615,180
+Movie 110,2021,History,9.4,1950886,Clint Eastwood,"Actor 185, Actor 141, Actor 48, Actor 43",108655816,118
+Movie 111,1989,Music,7.0,728778,Quentin Tarantino,"Actor 141, Actor 24",234686807,195
+Movie 112,2016,Music,7.0,2982608,Guy Ritchie,"Actor 128, Actor 124",291624974,214
+Movie 113,1996,History,5.7,4664273,Joss Whedon,"Actor 65, Actor 157, Actor 47",215911667,185
+Movie 114,2008,Adventure,8.2,4664977,James Cameron,"Actor 76, Actor 92, Actor 107, Actor 177",52731228,118
+Movie 115,2007,Comedy,8.2,1600826,David Fincher,"Actor 107, Actor 140, Actor 68, Actor 65",126066154,207
+Movie 116,1980,Fantasy,9.4,2363224,Quentin Tarantino,"Actor 49, Actor 54, Actor 12",232553674,123
+Movie 117,2000,Horror,8.3,1898847,Christopher Nolan,"Actor 13, Actor 106, Actor 126, Actor 151",289212750,87
+Movie 118,1982,Comedy,6.9,1691453,Christopher Nolan,"Actor 32, Actor 121, Actor 19, Actor 97",27593336,111
+Movie 119,1980,Horror,8.5,1020948,Ron Howard,"Actor 34, Actor 65, Actor 14",75427857,163
+Movie 120,1995,War,5.9,2955853,Steven Spielberg,"Actor 114, Actor 185, Actor 192, Actor 53",40973936,177
+Movie 121,2019,Music,7.8,4730815,Clint Eastwood,"Actor 167, Actor 20, Actor 149",299869802,199
+Movie 122,1993,Mystery,6.2,291527,Joss Whedon,"Actor 116, Actor 16",250132087,103
+Movie 123,1986,Animation,7.0,1123265,Joss Whedon,"Actor 159, Actor 40",58131657,149
+Movie 124,1995,Comedy,7.4,3323935,Quentin Tarantino,"Actor 86, Actor 49",90619156,196
+Movie 125,1976,Mystery,7.5,1221265,Francis Ford Coppola,"Actor 160, Actor 96, Actor 140, Actor 125",231167147,201
+Movie 126,2016,Thriller,8.3,1076124,Ridley Scott,"Actor 41, Actor 101",275531519,183
+Movie 127,2014,Action,7.9,737112,Ron Howard,"Actor 192, Actor 175",66989011,115
+Movie 128,1993,Animation,5.6,4060562,Christopher Nolan,"Actor 145, Actor 114",44835345,109
+Movie 129,2025,Animation,9.4,1611792,Ridley Scott,"Actor 149, Actor 1, Actor 71, Actor 11",229157293,146
+Movie 130,1999,Mystery,7.1,2671317,Christopher Nolan,"Actor 23, Actor 145, Actor 183",65683179,193
+Movie 131,2008,Fantasy,8.1,2438046,Joss Whedon,"Actor 68, Actor 172, Actor 107, Actor 195",262625378,158
+Movie 132,2000,Western,8.5,1136722,Peter Jackson,"Actor 69, Actor 159",263910661,162
+Movie 133,1994,Action,8.4,1678540,Francis Ford Coppola,"Actor 83, Actor 170",223343519,134
+Movie 134,2013,History,6.2,3835923,David Fincher,"Actor 79, Actor 158, Actor 182, Actor 114",213032302,194
+Movie 135,2011,Comedy,7.7,1178632,Clint Eastwood,"Actor 35, Actor 31, Actor 77, Actor 185",63372586,139
+Movie 136,1999,Fantasy,5.8,3155563,Peter Jackson,"Actor 168, Actor 162",164544074,126
+Movie 137,2021,Horror,9.5,4330732,James Cameron,"Actor 124, Actor 153, Actor 47, Actor 161, Actor 164",155375958,182
+Movie 138,2025,Music,6.3,1444405,Martin Scorsese,"Actor 163, Actor 2, Actor 89, Actor 162, Actor 27",131650140,102
+Movie 139,2004,Sci-Fi,5.1,501414,Peter Jackson,"Actor 166, Actor 149, Actor 17, Actor 118, Actor 171",137909025,123
+Movie 140,2006,Drama,9.4,2043936,Peter Jackson,"Actor 127, Actor 20, Actor 166, Actor 11",100902689,192
+Movie 141,1997,History,8.7,4181387,David Fincher,"Actor 13, Actor 95, Actor 68, Actor 15",243444791,206
+Movie 142,1975,History,9.1,4117375,Wes Anderson,"Actor 143, Actor 155, Actor 196, Actor 179, Actor 168",217705830,153
+Movie 143,2007,Documentary,7.6,3336014,Tim Burton,"Actor 1, Actor 35, Actor 2, Actor 54, Actor 188",252710697,89
+Movie 144,2024,Animation,6.3,2850807,Ron Howard,"Actor 195, Actor 167",280089829,166
+Movie 145,1971,Thriller,9.3,954535,Steven Spielberg,"Actor 75, Actor 24, Actor 150, Actor 85",201937224,157
+Movie 146,1996,Music,6.3,1247765,Wes Anderson,"Actor 133, Actor 175",121726135,169
+Movie 147,2014,Animation,5.0,2898203,Peter Jackson,"Actor 189, Actor 37, Actor 104, Actor 181",67026937,154
+Movie 148,2004,War,9.3,344572,Joss Whedon,"Actor 131, Actor 163, Actor 134",136104689,110
+Movie 149,1975,Sci-Fi,7.5,4458065,Francis Ford Coppola,"Actor 65, Actor 25, Actor 87, Actor 122",71944208,174
+Movie 150,2006,Drama,9.4,4233695,James Cameron,"Actor 120, Actor 119, Actor 127, Actor 6, Actor 36",257446714,161
+Movie 151,2017,Sport,9.5,1184026,James Cameron,"Actor 76, Actor 27, Actor 95, Actor 128",254028856,203
+Movie 152,1994,Sci-Fi,6.7,166376,Ron Howard,"Actor 72, Actor 40, Actor 67, Actor 84, Actor 147",19879615,174
+Movie 153,1978,Mystery,7.5,2012841,Quentin Tarantino,"Actor 115, Actor 171, Actor 68",287488758,143
+Movie 154,1992,Horror,5.0,3708885,Steven Spielberg,"Actor 138, Actor 83, Actor 9",287461547,174
+Movie 155,2002,Family,8.2,2355860,Joss Whedon,"Actor 168, Actor 128, Actor 161, Actor 156",168130635,167
+Movie 156,1995,War,5.1,4790570,James Cameron,"Actor 145, Actor 3, Actor 58, Actor 40",87676515,146
+Movie 157,1980,History,5.6,4135339,David Fincher,"Actor 3, Actor 145, Actor 177, Actor 52",91058341,183
+Movie 158,1978,Romance,9.4,1343722,Ridley Scott,"Actor 189, Actor 61, Actor 108, Actor 48",254930286,127
+Movie 159,1983,Comedy,5.1,1021019,James Cameron,"Actor 188, Actor 149, Actor 132",286023989,190
+Movie 160,2022,War,6.4,1560065,Steven Spielberg,"Actor 161, Actor 133, Actor 13, Actor 129",52868978,157
+Movie 161,2006,History,5.8,4189159,Peter Jackson,"Actor 111, Actor 30, Actor 131, Actor 158, Actor 2",21530285,140
+Movie 162,1985,Comedy,6.8,2519810,Quentin Tarantino,"Actor 167, Actor 196, Actor 119",12382510,177
+Movie 163,1981,Mystery,8.9,1807611,Ron Howard,"Actor 61, Actor 78",126798188,159
+Movie 164,1986,Animation,8.7,3549575,Tim Burton,"Actor 140, Actor 164, Actor 93, Actor 94",173334749,141
+Movie 165,1972,Sci-Fi,7.2,4036472,Ridley Scott,"Actor 44, Actor 73",293363984,201
+Movie 166,2024,Sci-Fi,9.2,4395614,Quentin Tarantino,"Actor 115, Actor 53, Actor 157, Actor 24, Actor 76",25073304,209
+Movie 167,1978,Comedy,9.5,622259,Francis Ford Coppola,"Actor 93, Actor 144",12949017,131
+Movie 168,1976,Adventure,6.4,2879618,Guy Ritchie,"Actor 85, Actor 160, Actor 140, Actor 77, Actor 66",230543679,88
+Movie 169,2015,Drama,6.4,4964202,James Cameron,"Actor 187, Actor 95",129850004,210
+Movie 170,1996,War,7.2,1336842,Tim Burton,"Actor 2, Actor 85",152887203,119
+Movie 171,1970,Documentary,6.3,2384245,Joss Whedon,"Actor 20, Actor 115, Actor 196, Actor 68, Actor 10",239785660,201
+Movie 172,1993,Comedy,7.9,4681754,Quentin Tarantino,"Actor 124, Actor 74, Actor 72, Actor 102",147617190,94
+Movie 173,1993,Animation,8.0,238174,Christopher Nolan,"Actor 94, Actor 84, Actor 121",182475460,212
+Movie 174,2018,Western,7.9,618503,Joss Whedon,"Actor 153, Actor 30, Actor 99",163807203,192
+Movie 175,1996,Crime,8.4,1872146,Peter Jackson,"Actor 192, Actor 122, Actor 144, Actor 165",195255016,82
+Movie 176,2000,History,9.5,56412,Clint Eastwood,"Actor 169, Actor 114",168545368,194
+Movie 177,2009,Adventure,7.0,3153382,Ridley Scott,"Actor 147, Actor 34, Actor 106, Actor 143, Actor 55",29146023,129
+Movie 178,1993,Thriller,8.2,594410,Ron Howard,"Actor 157, Actor 3, Actor 92, Actor 194",282221309,122
+Movie 179,1972,Romance,7.9,3507656,Joss Whedon,"Actor 100, Actor 171, Actor 114, Actor 153",183211309,105
+Movie 180,2008,Romance,7.8,697404,Martin Scorsese,"Actor 137, Actor 112, Actor 198, Actor 133",169166869,173
+Movie 181,2008,Sport,8.7,167506,Martin Scorsese,"Actor 72, Actor 74, Actor 170",148333558,141
+Movie 182,1995,Action,6.5,3242447,James Cameron,"Actor 61, Actor 70",258115402,97
+Movie 183,1981,Adventure,6.3,4741648,Francis Ford Coppola,"Actor 140, Actor 150, Actor 173, Actor 65",95776663,190
+Movie 184,1999,Thriller,9.1,4272816,Ridley Scott,"Actor 157, Actor 146, Actor 74, Actor 99",118757127,183
+Movie 185,2008,Thriller,7.5,976780,Peter Jackson,"Actor 190, Actor 16",166824842,114
+Movie 186,2002,Documentary,6.5,1874124,Peter Jackson,"Actor 156, Actor 24, Actor 100, Actor 165",201879352,103
+Movie 187,2004,Thriller,5.8,4426630,Christopher Nolan,"Actor 149, Actor 162, Actor 161, Actor 97",161666994,117
+Movie 188,1988,Drama,9.4,4920885,Guy Ritchie,"Actor 36, Actor 43, Actor 93",46087340,195
+Movie 189,2018,Fantasy,5.1,4709552,Tim Burton,"Actor 93, Actor 42, Actor 81, Actor 18",297271736,201
+Movie 190,1979,Drama,7.7,829426,Steven Spielberg,"Actor 133, Actor 164, Actor 123, Actor 95",202586825,167
+Movie 191,1996,Western,5.6,4727389,Guy Ritchie,"Actor 189, Actor 173, Actor 46, Actor 48, Actor 99",26901516,106
+Movie 192,1975,Drama,7.8,422465,David Fincher,"Actor 169, Actor 64, Actor 16",169007310,141
+Movie 193,2023,Crime,7.3,3618665,Francis Ford Coppola,"Actor 37, Actor 166, Actor 101, Actor 129, Actor 75",43307152,89
+Movie 194,1986,Thriller,8.8,19105,David Fincher,"Actor 184, Actor 62, Actor 108, Actor 29, Actor 104",278127923,132
+Movie 195,1973,Mystery,6.1,4448821,Peter Jackson,"Actor 25, Actor 58",189190815,213
+Movie 196,2007,History,9.2,4569810,Quentin Tarantino,"Actor 128, Actor 112, Actor 133, Actor 111, Actor 79",299506570,179
+Movie 197,2007,Action,6.8,3032445,Christopher Nolan,"Actor 32, Actor 178, Actor 12",253909575,210
+Movie 198,1977,Music,5.3,758843,Martin Scorsese,"Actor 80, Actor 189, Actor 2, Actor 108",152064769,142
+Movie 199,2003,Sport,8.9,4092250,Clint Eastwood,"Actor 118, Actor 158, Actor 60, Actor 44, Actor 58",152345573,190
+Movie 200,1980,Family,8.1,403753,James Cameron,"Actor 166, Actor 172, Actor 192, Actor 146",96197611,126
+Movie 201,1972,Horror,5.7,1833308,Francis Ford Coppola,"Actor 101, Actor 1",204023205,105
+Movie 202,1987,Thriller,7.1,2817016,Guy Ritchie,"Actor 6, Actor 55, Actor 151, Actor 89, Actor 86",98657997,122
+Movie 203,1986,Comedy,5.7,2569044,Guy Ritchie,"Actor 79, Actor 86, Actor 134, Actor 58, Actor 187",214979379,199
+Movie 204,1976,Family,7.7,1867147,Francis Ford Coppola,"Actor 132, Actor 18, Actor 99, Actor 15",66314130,148
+Movie 205,1989,Comedy,6.2,3191658,Martin Scorsese,"Actor 62, Actor 84, Actor 18, Actor 96, Actor 190",49796108,133
+Movie 206,1972,Comedy,6.0,4399844,Clint Eastwood,"Actor 130, Actor 60, Actor 96",135464908,192
+Movie 207,2012,Music,7.4,1176098,Tim Burton,"Actor 50, Actor 1, Actor 47",46939985,199
+Movie 208,1988,Drama,6.2,213776,Clint Eastwood,"Actor 147, Actor 19, Actor 31, Actor 62",165638034,183
+Movie 209,1972,History,5.4,443081,Quentin Tarantino,"Actor 88, Actor 11, Actor 175, Actor 152",229619046,159
+Movie 210,1985,Sci-Fi,8.7,2596335,Wes Anderson,"Actor 157, Actor 90, Actor 119, Actor 85, Actor 166",86522653,87
+Movie 211,1990,Sci-Fi,5.3,878925,Quentin Tarantino,"Actor 161, Actor 21, Actor 42, Actor 22, Actor 14",198802809,136
+Movie 212,2002,Romance,5.9,56797,Martin Scorsese,"Actor 123, Actor 175, Actor 199, Actor 138",281831520,159
+Movie 213,1981,Crime,9.4,4170715,Tim Burton,"Actor 142, Actor 174, Actor 78",52039372,84
+Movie 214,1982,Mystery,7.1,1915008,Tim Burton,"Actor 142, Actor 71, Actor 51",222669169,186
+Movie 215,1988,Documentary,6.3,4535112,Ron Howard,"Actor 85, Actor 16, Actor 48",39664503,133
+Movie 216,1996,Crime,6.7,4819911,Quentin Tarantino,"Actor 179, Actor 198, Actor 200, Actor 194",5843928,127
+Movie 217,1999,Adventure,5.6,1098757,James Cameron,"Actor 130, Actor 184, Actor 135, Actor 106",158601143,196
+Movie 218,1982,Animation,7.2,2173519,Tim Burton,"Actor 21, Actor 94, Actor 168",31912121,126
+Movie 219,1981,Crime,7.7,4311733,Francis Ford Coppola,"Actor 47, Actor 50",250450553,92
+Movie 220,1980,Family,5.5,534306,Ron Howard,"Actor 138, Actor 119, Actor 111",243011585,203
+Movie 221,2006,Fantasy,7.6,835084,Peter Jackson,"Actor 112, Actor 103",129457603,85
+Movie 222,1999,History,6.6,3357226,Peter Jackson,"Actor 110, Actor 200",267328197,147
+Movie 223,2009,Comedy,9.3,3142539,Guy Ritchie,"Actor 99, Actor 31, Actor 188",169912122,200
+Movie 224,2012,Sci-Fi,7.6,42207,Christopher Nolan,"Actor 181, Actor 45",104022654,99
+Movie 225,1979,Sci-Fi,7.3,3949488,Francis Ford Coppola,"Actor 25, Actor 191",138463681,181
+Movie 226,2025,Western,6.7,1300774,Tim Burton,"Actor 148, Actor 71",113378668,113
+Movie 227,2010,Animation,8.4,4314340,David Fincher,"Actor 87, Actor 62, Actor 138, Actor 145, Actor 16",30569971,181
+Movie 228,2016,Documentary,6.0,2466122,Martin Scorsese,"Actor 181, Actor 126, Actor 53",213904902,218
+Movie 229,2020,Adventure,6.0,2118527,Wes Anderson,"Actor 152, Actor 167, Actor 37",94666413,102
+Movie 230,2004,Sport,7.9,3568010,Ridley Scott,"Actor 77, Actor 64",271088168,163
+Movie 231,1970,Music,6.3,965126,Clint Eastwood,"Actor 197, Actor 50, Actor 144, Actor 145, Actor 45",116461130,97
+Movie 232,1983,Horror,5.3,4658160,Steven Spielberg,"Actor 85, Actor 10",179147577,220
+Movie 233,2004,Family,6.9,2029474,Ridley Scott,"Actor 111, Actor 36",224324006,160
+Movie 234,2020,Action,6.2,120557,Martin Scorsese,"Actor 33, Actor 193",89089697,186
+Movie 235,1977,Crime,5.1,3210998,Ron Howard,"Actor 119, Actor 17, Actor 52",59486365,155
+Movie 236,2010,Thriller,7.6,1731290,David Fincher,"Actor 175, Actor 74, Actor 76",81473661,155
+Movie 237,2001,Western,8.9,3104981,James Cameron,"Actor 122, Actor 153",38166675,96
+Movie 238,1973,Fantasy,6.1,4522153,Guy Ritchie,"Actor 184, Actor 119, Actor 87, Actor 79, Actor 195",239025961,146
+Movie 239,1976,Comedy,8.3,3792988,Clint Eastwood,"Actor 93, Actor 187, Actor 141, Actor 25, Actor 122",75962143,90
+Movie 240,2006,Thriller,6.1,2372655,Clint Eastwood,"Actor 195, Actor 126, Actor 177, Actor 98",132956554,83
+Movie 241,2005,Horror,9.3,3892287,Clint Eastwood,"Actor 57, Actor 178, Actor 116",195508776,180
+Movie 242,1984,Family,5.1,2368897,Peter Jackson,"Actor 123, Actor 186, Actor 42, Actor 140, Actor 36",33124210,176
+Movie 243,2009,Adventure,6.0,4182374,Peter Jackson,"Actor 165, Actor 8, Actor 105, Actor 27, Actor 66",47041453,84
+Movie 244,2023,Romance,5.6,1489152,James Cameron,"Actor 10, Actor 12, Actor 41",79804421,123
+Movie 245,1987,War,5.7,4904857,Wes Anderson,"Actor 177, Actor 166, Actor 23, Actor 138, Actor 157",138962529,187
+Movie 246,2020,Action,9.1,841019,Wes Anderson,"Actor 171, Actor 84, Actor 111, Actor 14",221399097,203
+Movie 247,1971,Mystery,6.0,3864256,Quentin Tarantino,"Actor 150, Actor 9, Actor 13",1343954,156
+Movie 248,1970,History,7.8,2737623,Christopher Nolan,"Actor 154, Actor 85, Actor 99",60710613,130
+Movie 249,2004,Mystery,8.9,1027994,James Cameron,"Actor 169, Actor 121",241488377,217
+Movie 250,2020,Comedy,8.4,2422281,Martin Scorsese,"Actor 189, Actor 156",38871030,149
+Movie 251,1996,Sport,7.3,1406178,Guy Ritchie,"Actor 170, Actor 6, Actor 102",240706209,105
+Movie 252,1974,Fantasy,7.3,819304,Steven Spielberg,"Actor 97, Actor 24, Actor 115, Actor 142, Actor 12",298240563,81
+Movie 253,1982,Documentary,7.7,579379,Peter Jackson,"Actor 123, Actor 26",62654072,138
+Movie 254,2024,Sci-Fi,9.1,3537362,Quentin Tarantino,"Actor 77, Actor 177, Actor 134",115926803,152
+Movie 255,1982,War,7.8,2555243,Wes Anderson,"Actor 181, Actor 105, Actor 12, Actor 56",292306519,161
+Movie 256,1999,Mystery,9.5,1356453,Francis Ford Coppola,"Actor 111, Actor 152, Actor 54",261130547,145
+Movie 257,2008,Drama,9.5,4352951,Steven Spielberg,"Actor 87, Actor 176",218112020,174
+Movie 258,2003,Animation,7.3,2451694,Guy Ritchie,"Actor 154, Actor 60, Actor 170, Actor 189",150692491,196
+Movie 259,1994,Comedy,8.7,240493,Ridley Scott,"Actor 195, Actor 35, Actor 90, Actor 118, Actor 105",278036190,199
+Movie 260,1997,Thriller,7.0,839386,Christopher Nolan,"Actor 180, Actor 190, Actor 14, Actor 51, Actor 191",141078199,129
+Movie 261,2013,Music,6.6,2564827,Wes Anderson,"Actor 189, Actor 166, Actor 62",128710282,195
+Movie 262,1979,War,7.0,3092306,Clint Eastwood,"Actor 9, Actor 149",29611618,219
+Movie 263,1998,Family,6.4,3717119,Tim Burton,"Actor 96, Actor 110",205872298,145
+Movie 264,1986,Thriller,5.4,2535404,Tim Burton,"Actor 173, Actor 26, Actor 146",66965281,93
+Movie 265,1980,Music,9.3,69777,Peter Jackson,"Actor 200, Actor 75, Actor 53",224893650,193
+Movie 266,1997,Action,7.8,2257785,Peter Jackson,"Actor 49, Actor 183, Actor 69, Actor 179",115606448,147
+Movie 267,2007,Sport,9.4,4449710,Francis Ford Coppola,"Actor 197, Actor 60, Actor 137, Actor 182",281538940,82
+Movie 268,1978,Crime,5.3,4710857,Wes Anderson,"Actor 185, Actor 137, Actor 1, Actor 107",169130017,106
+Movie 269,1995,Romance,7.9,533977,Quentin Tarantino,"Actor 88, Actor 84",217585781,104
+Movie 270,1992,Fantasy,8.4,4098546,Quentin Tarantino,"Actor 123, Actor 79",191649096,189
+Movie 271,1985,Sci-Fi,8.2,4510199,Francis Ford Coppola,"Actor 173, Actor 43, Actor 123, Actor 9",171035122,89
+Movie 272,2015,Family,7.9,2288502,Wes Anderson,"Actor 98, Actor 40, Actor 140, Actor 85, Actor 65",285525691,199
+Movie 273,1997,War,6.8,2502347,Quentin Tarantino,"Actor 187, Actor 119, Actor 113, Actor 77, Actor 82",181589855,182
+Movie 274,1972,Mystery,7.7,1294527,David Fincher,"Actor 188, Actor 115, Actor 179, Actor 144",183119631,181
+Movie 275,1971,War,9.0,3865857,Francis Ford Coppola,"Actor 121, Actor 180, Actor 61, Actor 166, Actor 158",246068582,118
+Movie 276,2006,Sci-Fi,9.2,2042413,Ridley Scott,"Actor 154, Actor 82, Actor 165, Actor 37, Actor 16",140351997,159
+Movie 277,1993,Action,5.6,234827,James Cameron,"Actor 161, Actor 39, Actor 150",233821980,180
+Movie 278,2006,Music,7.5,4576914,Joss Whedon,"Actor 46, Actor 50",23496641,153
+Movie 279,1972,Fantasy,7.2,327269,Ron Howard,"Actor 169, Actor 69, Actor 18, Actor 82, Actor 132",108919290,189
+Movie 280,1974,Documentary,5.9,2559346,Ron Howard,"Actor 104, Actor 13, Actor 50",287744481,100
+Movie 281,2023,History,6.2,1402853,Martin Scorsese,"Actor 59, Actor 187, Actor 16",154435769,201
+Movie 282,2007,Thriller,7.1,3234180,Christopher Nolan,"Actor 107, Actor 103, Actor 129, Actor 82",208470648,134
+Movie 283,2012,Adventure,7.6,426343,David Fincher,"Actor 151, Actor 65, Actor 191, Actor 44, Actor 38",67285459,101
+Movie 284,1990,Thriller,6.0,3544037,Tim Burton,"Actor 197, Actor 198, Actor 119, Actor 54, Actor 176",80249335,195
+Movie 285,1998,Sport,6.2,840630,Martin Scorsese,"Actor 181, Actor 111, Actor 65",187955837,120
+Movie 286,1993,Animation,8.7,264638,Tim Burton,"Actor 27, Actor 15, Actor 40, Actor 46, Actor 191",173157464,85
+Movie 287,1997,Romance,5.8,1439696,Christopher Nolan,"Actor 185, Actor 10, Actor 92",226547679,158
+Movie 288,1987,Animation,6.8,808672,Wes Anderson,"Actor 120, Actor 62, Actor 1",236882043,158
+Movie 289,1989,Animation,8.6,2213787,Guy Ritchie,"Actor 33, Actor 79, Actor 139, Actor 49, Actor 36",100073826,109
+Movie 290,2012,Fantasy,7.0,150812,James Cameron,"Actor 185, Actor 128, Actor 147",292811319,202
+Movie 291,1996,Thriller,7.1,1057251,Guy Ritchie,"Actor 122, Actor 73, Actor 97, Actor 47, Actor 124",262178895,115
+Movie 292,1991,Crime,8.2,755870,Steven Spielberg,"Actor 170, Actor 158",297775042,135
+Movie 293,2021,Crime,7.6,2288860,Steven Spielberg,"Actor 89, Actor 23, Actor 2, Actor 99, Actor 144",85300292,106
+Movie 294,2015,Animation,6.0,3311879,James Cameron,"Actor 144, Actor 105, Actor 39, Actor 182",142854240,126
+Movie 295,1986,Music,6.1,4257929,David Fincher,"Actor 163, Actor 12, Actor 125, Actor 91",113190189,134
+Movie 296,1977,War,9.0,444622,Wes Anderson,"Actor 193, Actor 117, Actor 37",248001879,85
+Movie 297,2008,Drama,7.0,1925392,Quentin Tarantino,"Actor 2, Actor 40, Actor 76, Actor 191",45136200,206
+Movie 298,2011,Music,9.3,4604609,Steven Spielberg,"Actor 179, Actor 188, Actor 56, Actor 114, Actor 151",131086422,200
+Movie 299,1980,Sport,7.1,2677295,Martin Scorsese,"Actor 7, Actor 15, Actor 128",125323633,104
+Movie 300,1985,Crime,7.4,3279267,Guy Ritchie,"Actor 49, Actor 131, Actor 72, Actor 105, Actor 146",97619407,160
+Movie 301,1976,Thriller,6.1,4022307,Quentin Tarantino,"Actor 198, Actor 50, Actor 40, Actor 38, Actor 97",169192339,100
+Movie 302,2018,Action,6.7,3491542,Clint Eastwood,"Actor 145, Actor 152",154152937,120
+Movie 303,2012,Comedy,5.2,4057323,Christopher Nolan,"Actor 102, Actor 16, Actor 111, Actor 31",285240092,205
+Movie 304,1985,Adventure,5.1,2322463,Clint Eastwood,"Actor 79, Actor 32",4296336,135
+Movie 305,1992,History,6.8,828863,Clint Eastwood,"Actor 135, Actor 130, Actor 28",289790873,142
+Movie 306,2008,Mystery,8.4,1528584,Peter Jackson,"Actor 151, Actor 102, Actor 15",288386927,125
+Movie 307,1990,Sci-Fi,9.1,1632453,Martin Scorsese,"Actor 70, Actor 74, Actor 59",261746570,185
+Movie 308,2015,Fantasy,5.3,3072151,Clint Eastwood,"Actor 5, Actor 51",192443092,103
+Movie 309,2005,Music,5.2,3197215,Wes Anderson,"Actor 166, Actor 168, Actor 156, Actor 37",7793866,80
+Movie 310,1971,War,9.1,1558949,Guy Ritchie,"Actor 200, Actor 175, Actor 134, Actor 30, Actor 89",71205785,143
+Movie 311,1990,Sport,6.8,344221,Francis Ford Coppola,"Actor 100, Actor 95, Actor 42, Actor 71, Actor 66",200880089,162
+Movie 312,2020,Mystery,8.8,692752,Ron Howard,"Actor 25, Actor 69, Actor 55",165375567,99
+Movie 313,2024,Crime,6.1,1784025,David Fincher,"Actor 170, Actor 53, Actor 162",298386507,135
+Movie 314,1978,Crime,5.4,4427023,Peter Jackson,"Actor 141, Actor 5, Actor 149, Actor 131, Actor 58",133377339,145
+Movie 315,2011,Drama,8.7,2689101,Peter Jackson,"Actor 183, Actor 3, Actor 110, Actor 144, Actor 164",233579290,203
+Movie 316,1997,Animation,7.8,1756253,Martin Scorsese,"Actor 81, Actor 10, Actor 23, Actor 119",295477967,176
+Movie 317,1997,Horror,6.0,2479426,Peter Jackson,"Actor 2, Actor 28, Actor 82, Actor 87, Actor 71",173612645,155
+Movie 318,1990,Adventure,9.1,1413105,Quentin Tarantino,"Actor 135, Actor 36, Actor 157, Actor 72",36492263,187
+Movie 319,1978,Romance,6.0,981243,Christopher Nolan,"Actor 113, Actor 77, Actor 12, Actor 65",261628839,176
+Movie 320,2011,Romance,9.0,4208891,Francis Ford Coppola,"Actor 104, Actor 24",36881379,109
+Movie 321,1988,War,5.7,1163382,David Fincher,"Actor 105, Actor 181, Actor 198, Actor 1, Actor 63",32857292,114
+Movie 322,2008,Fantasy,6.0,4932942,Clint Eastwood,"Actor 146, Actor 164, Actor 43, Actor 168",173875583,99
+Movie 323,1988,Crime,6.5,1432982,Ron Howard,"Actor 181, Actor 82, Actor 112",19306673,177
+Movie 324,1998,History,6.1,4920263,David Fincher,"Actor 169, Actor 52, Actor 162",11624691,124
+Movie 325,2006,Western,7.3,662150,Ridley Scott,"Actor 39, Actor 106, Actor 194, Actor 54",135836935,110
+Movie 326,1998,Documentary,6.5,4453898,Guy Ritchie,"Actor 79, Actor 83, Actor 191, Actor 123",249347301,163
+Movie 327,2005,Drama,6.0,687601,James Cameron,"Actor 2, Actor 85, Actor 20",25173120,191
+Movie 328,2016,War,5.4,2664995,Clint Eastwood,"Actor 193, Actor 140, Actor 127",129774707,184
+Movie 329,1971,Drama,8.9,3241612,Christopher Nolan,"Actor 22, Actor 118, Actor 78",124985019,185
+Movie 330,2018,Action,8.7,1106805,James Cameron,"Actor 187, Actor 106, Actor 107, Actor 101, Actor 40",13226240,120
+Movie 331,1992,Sci-Fi,5.0,3155433,Peter Jackson,"Actor 71, Actor 9, Actor 1, Actor 163",104937165,162
+Movie 332,2022,Thriller,9.4,2703071,Clint Eastwood,"Actor 6, Actor 110",146265593,81
+Movie 333,2019,Horror,5.4,3718766,David Fincher,"Actor 151, Actor 14",102615380,204
+Movie 334,1980,Mystery,8.4,324300,Martin Scorsese,"Actor 98, Actor 84",247506036,205
+Movie 335,2017,Crime,9.1,2743461,Ron Howard,"Actor 34, Actor 179, Actor 16, Actor 86, Actor 129",39822899,160
+Movie 336,1984,Action,7.3,3374359,Quentin Tarantino,"Actor 141, Actor 78",53559087,207
+Movie 337,2021,Family,7.2,2480800,James Cameron,"Actor 22, Actor 192, Actor 141, Actor 19, Actor 178",290921829,150
+Movie 338,2012,Crime,5.7,3398772,Quentin Tarantino,"Actor 51, Actor 9, Actor 33, Actor 21",139674409,101
+Movie 339,2024,Romance,6.2,4573036,Joss Whedon,"Actor 62, Actor 125",234772825,103
+Movie 340,2008,Fantasy,8.3,2616440,Clint Eastwood,"Actor 105, Actor 200, Actor 6, Actor 106",26047360,115
+Movie 341,2002,Mystery,6.3,2923687,Ron Howard,"Actor 68, Actor 181, Actor 2",91095430,108
+Movie 342,1994,Sci-Fi,5.2,3567018,Quentin Tarantino,"Actor 27, Actor 25, Actor 92",222567090,139
+Movie 343,1972,Thriller,5.7,2504672,Joss Whedon,"Actor 189, Actor 18, Actor 160, Actor 98",131064292,166
+Movie 344,1974,Mystery,7.6,1768767,Quentin Tarantino,"Actor 177, Actor 99, Actor 8, Actor 20, Actor 178",195311580,155
+Movie 345,2017,Horror,7.2,2876589,David Fincher,"Actor 143, Actor 99, Actor 43",172192082,92
+Movie 346,1978,History,8.6,3906534,Christopher Nolan,"Actor 87, Actor 88",52787216,206
+Movie 347,1992,Animation,8.3,3037075,Clint Eastwood,"Actor 93, Actor 155",199345196,108
+Movie 348,2025,Family,9.5,2954970,Guy Ritchie,"Actor 176, Actor 76",59709810,164
+Movie 349,2006,Romance,8.4,2599836,Martin Scorsese,"Actor 191, Actor 49, Actor 67",265772916,124
+Movie 350,1983,Animation,5.2,1951691,Martin Scorsese,"Actor 151, Actor 17, Actor 168, Actor 164, Actor 144",12972655,210
+Movie 351,1978,Sci-Fi,5.4,1605976,Tim Burton,"Actor 38, Actor 78, Actor 7, Actor 91, Actor 1",215450341,96
+Movie 352,2025,Documentary,5.7,868577,Peter Jackson,"Actor 133, Actor 63, Actor 60, Actor 120, Actor 172",219501239,164
+Movie 353,2015,Family,5.9,2341185,David Fincher,"Actor 161, Actor 154, Actor 171, Actor 173",72338188,99
+Movie 354,1981,Sport,6.0,1439987,Joss Whedon,"Actor 158, Actor 25, Actor 102, Actor 192",35461360,118
+Movie 355,1992,Western,5.9,4674450,Wes Anderson,"Actor 164, Actor 130, Actor 122, Actor 10",186125035,98
+Movie 356,2024,Comedy,8.6,4607856,Clint Eastwood,"Actor 14, Actor 2, Actor 58, Actor 196, Actor 198",210443430,134
+Movie 357,1976,Fantasy,8.5,350945,Ron Howard,"Actor 85, Actor 65, Actor 108, Actor 10",169068423,82
+Movie 358,1980,History,7.6,2892139,James Cameron,"Actor 55, Actor 37",65450110,177
+Movie 359,2012,Music,8.0,3048703,Tim Burton,"Actor 171, Actor 179",1847864,146
+Movie 360,2013,Thriller,8.0,2719523,Tim Burton,"Actor 140, Actor 136, Actor 85, Actor 115, Actor 16",80218883,173
+Movie 361,2008,Fantasy,5.3,122139,Francis Ford Coppola,"Actor 166, Actor 68, Actor 192, Actor 73",273346509,199
+Movie 362,2007,Comedy,5.4,539869,Martin Scorsese,"Actor 13, Actor 189, Actor 183",173288407,113
+Movie 363,1973,Adventure,5.6,3347773,Ridley Scott,"Actor 41, Actor 150, Actor 8, Actor 189, Actor 160",180273000,215
+Movie 364,2007,Horror,8.0,3290475,Guy Ritchie,"Actor 6, Actor 85, Actor 179, Actor 60, Actor 134",299860786,189
+Movie 365,1973,Comedy,7.4,4768719,James Cameron,"Actor 88, Actor 96, Actor 198, Actor 162, Actor 151",196838845,154
+Movie 366,2002,Horror,9.2,2601104,Christopher Nolan,"Actor 187, Actor 90, Actor 18",230463998,219
+Movie 367,2002,Family,5.1,1269351,Tim Burton,"Actor 77, Actor 126",220139536,100
+Movie 368,1997,Mystery,6.1,68458,James Cameron,"Actor 47, Actor 133",118812710,118
+Movie 369,1976,Action,6.3,514271,Steven Spielberg,"Actor 137, Actor 89, Actor 142, Actor 128",232448519,109
+Movie 370,2015,Sci-Fi,9.3,1638271,Christopher Nolan,"Actor 154, Actor 107",167150790,211
+Movie 371,2005,Sport,6.1,2074685,Joss Whedon,"Actor 79, Actor 4, Actor 139, Actor 179, Actor 97",148858882,107
+Movie 372,2000,Family,7.0,3959024,Clint Eastwood,"Actor 34, Actor 40, Actor 96, Actor 190, Actor 106",91249673,219
+Movie 373,2022,Mystery,6.4,537577,Ridley Scott,"Actor 200, Actor 68, Actor 77, Actor 81",273443489,219
+Movie 374,1990,Adventure,7.2,1623380,Clint Eastwood,"Actor 72, Actor 21, Actor 107",19596175,132
+Movie 375,2001,War,6.5,405228,Joss Whedon,"Actor 191, Actor 68, Actor 130, Actor 4, Actor 183",66480908,171
+Movie 376,1984,Music,6.3,88960,Ron Howard,"Actor 76, Actor 177, Actor 104",181274780,90
+Movie 377,2013,Music,5.4,244684,Peter Jackson,"Actor 62, Actor 150",183497239,154
+Movie 378,2024,Mystery,8.6,1234124,Quentin Tarantino,"Actor 78, Actor 114, Actor 21, Actor 178, Actor 104",152882595,150
+Movie 379,2005,Western,9.3,4954357,Wes Anderson,"Actor 157, Actor 138",211360524,120
+Movie 380,1995,Western,8.6,2519765,Ron Howard,"Actor 123, Actor 35, Actor 152, Actor 102",72582323,116
+Movie 381,1974,Thriller,8.1,4469554,Francis Ford Coppola,"Actor 112, Actor 180, Actor 25, Actor 93, Actor 46",92214265,142
+Movie 382,2017,Romance,7.0,86068,Wes Anderson,"Actor 19, Actor 183, Actor 77, Actor 36, Actor 177",93231505,195
+Movie 383,2000,Romance,6.4,4221535,Quentin Tarantino,"Actor 40, Actor 129, Actor 125, Actor 1",157227848,188
+Movie 384,1987,Sport,8.1,4364395,Peter Jackson,"Actor 14, Actor 163",260051107,108
+Movie 385,1982,Music,6.6,3223540,Ridley Scott,"Actor 118, Actor 7, Actor 54, Actor 96",44910786,86
+Movie 386,1997,Animation,8.8,4807383,Joss Whedon,"Actor 61, Actor 10, Actor 189",41231119,105
+Movie 387,2015,Sport,5.3,3821072,Joss Whedon,"Actor 175, Actor 141, Actor 63, Actor 87",277688461,95
+Movie 388,1991,Drama,5.3,1904493,Ron Howard,"Actor 182, Actor 114, Actor 185, Actor 103",34139006,220
+Movie 389,1991,Sport,5.7,1274475,Wes Anderson,"Actor 160, Actor 43, Actor 191, Actor 41",159662760,108
+Movie 390,2015,Sci-Fi,6.0,282563,Quentin Tarantino,"Actor 40, Actor 50",157538596,188
+Movie 391,2012,Documentary,6.8,3452153,Francis Ford Coppola,"Actor 150, Actor 54, Actor 28",36493078,83
+Movie 392,1998,War,7.1,1353987,Peter Jackson,"Actor 178, Actor 83, Actor 44",183120884,84
+Movie 393,2001,Western,8.6,538531,Peter Jackson,"Actor 157, Actor 4, Actor 56, Actor 109",80383833,128
+Movie 394,1996,Fantasy,8.5,1875592,Ridley Scott,"Actor 197, Actor 2, Actor 175",207331718,96
+Movie 395,2018,Thriller,6.0,406203,Joss Whedon,"Actor 125, Actor 129, Actor 87",186894254,104
+Movie 396,2005,Music,9.2,3741544,Peter Jackson,"Actor 8, Actor 61, Actor 72, Actor 85",161863732,200
+Movie 397,1999,Mystery,8.9,2263158,Joss Whedon,"Actor 154, Actor 55, Actor 166",39069370,178
+Movie 398,1986,Action,5.2,3432516,Francis Ford Coppola,"Actor 94, Actor 146, Actor 53, Actor 108",4257120,164
+Movie 399,2021,Action,8.0,1936846,Tim Burton,"Actor 37, Actor 120, Actor 44",127953347,137
+Movie 400,2002,Fantasy,5.6,1397517,Ron Howard,"Actor 186, Actor 171, Actor 9",147868583,137
+Movie 401,1974,Adventure,5.2,4049227,David Fincher,"Actor 199, Actor 45, Actor 27, Actor 170",207757064,193
+Movie 402,2004,Music,7.5,924186,Ridley Scott,"Actor 68, Actor 24",88312922,217
+Movie 403,1997,Crime,6.4,2505412,Joss Whedon,"Actor 101, Actor 188",30487917,121
+Movie 404,2011,Crime,5.6,3969215,Clint Eastwood,"Actor 71, Actor 59, Actor 113, Actor 14",274342383,173
+Movie 405,1984,Music,5.6,4139768,James Cameron,"Actor 44, Actor 56",279250813,136
+Movie 406,1983,Adventure,8.2,303487,Christopher Nolan,"Actor 31, Actor 67",29170590,105
+Movie 407,2008,Music,8.8,754169,Tim Burton,"Actor 98, Actor 86",66981887,203
+Movie 408,1993,Mystery,6.6,3055207,Peter Jackson,"Actor 134, Actor 85",244985224,132
+Movie 409,2019,Adventure,9.0,4957081,Clint Eastwood,"Actor 195, Actor 53, Actor 95, Actor 55",34678220,99
+Movie 410,1978,Comedy,5.4,4342277,Martin Scorsese,"Actor 102, Actor 124, Actor 30, Actor 121",209254161,84
+Movie 411,2013,Music,7.3,193407,James Cameron,"Actor 35, Actor 175, Actor 41, Actor 147",174177018,117
+Movie 412,1975,Thriller,8.6,232090,Martin Scorsese,"Actor 146, Actor 29, Actor 41, Actor 108, Actor 98",45822356,132
+Movie 413,2008,Family,9.5,2500107,Francis Ford Coppola,"Actor 165, Actor 25, Actor 77, Actor 97",221466350,171
+Movie 414,2016,Documentary,6.2,2397259,Quentin Tarantino,"Actor 8, Actor 169, Actor 183, Actor 160",102854595,117
+Movie 415,1978,Documentary,7.5,4881835,Ridley Scott,"Actor 156, Actor 193",210977469,186
+Movie 416,2004,Music,5.8,4700898,Clint Eastwood,"Actor 49, Actor 100, Actor 163, Actor 177, Actor 90",114606264,182
+Movie 417,2019,History,8.8,3162242,Ridley Scott,"Actor 77, Actor 5",287865351,117
+Movie 418,1979,War,6.8,2021809,Joss Whedon,"Actor 42, Actor 199, Actor 52, Actor 78, Actor 55",77471567,190
+Movie 419,2004,Documentary,7.1,4709209,Steven Spielberg,"Actor 68, Actor 87, Actor 15, Actor 167, Actor 25",95285449,187
+Movie 420,2006,Family,5.5,847430,Ron Howard,"Actor 139, Actor 40, Actor 102",192571096,207
+Movie 421,2004,Action,6.9,803826,Clint Eastwood,"Actor 36, Actor 130, Actor 81, Actor 126, Actor 117",240644150,107
+Movie 422,1986,Animation,8.0,1907518,David Fincher,"Actor 149, Actor 31, Actor 93, Actor 182",188278059,98
+Movie 423,1974,War,9.3,2180896,Peter Jackson,"Actor 100, Actor 149, Actor 17, Actor 123",40382516,83
+Movie 424,2005,Sci-Fi,9.3,1700194,Wes Anderson,"Actor 10, Actor 25",22166783,99
+Movie 425,1977,War,5.3,891335,Tim Burton,"Actor 32, Actor 93",79160689,130
+Movie 426,1979,Sci-Fi,9.1,3763115,Steven Spielberg,"Actor 95, Actor 64, Actor 103",117444522,168
+Movie 427,1990,Drama,6.5,963534,Guy Ritchie,"Actor 147, Actor 84, Actor 174, Actor 11, Actor 55",265656448,108
+Movie 428,2021,War,7.0,3567240,Martin Scorsese,"Actor 79, Actor 149, Actor 160, Actor 105, Actor 55",219323970,97
+Movie 429,2007,Drama,7.3,2770382,Quentin Tarantino,"Actor 124, Actor 143, Actor 77",152108218,180
+Movie 430,1986,Adventure,8.7,1494761,Clint Eastwood,"Actor 180, Actor 3, Actor 57, Actor 171",130311033,155
+Movie 431,1992,Thriller,7.3,4043040,Francis Ford Coppola,"Actor 84, Actor 129, Actor 28",23741144,113
+Movie 432,1993,History,7.7,919713,David Fincher,"Actor 1, Actor 164, Actor 144, Actor 44",156570664,128
+Movie 433,1972,Horror,5.9,2693987,Wes Anderson,"Actor 100, Actor 125, Actor 75",273676171,150
+Movie 434,1981,Sport,6.0,2094275,David Fincher,"Actor 26, Actor 24, Actor 16",246774937,186
+Movie 435,2023,Sport,5.8,1407296,Joss Whedon,"Actor 198, Actor 141, Actor 59, Actor 86, Actor 32",2136801,114
+Movie 436,2018,Romance,8.8,726758,Martin Scorsese,"Actor 200, Actor 136, Actor 6, Actor 112, Actor 144",114661538,100
+Movie 437,2025,Romance,7.7,3335075,Tim Burton,"Actor 152, Actor 108, Actor 28",11523280,197
+Movie 438,2005,Horror,6.1,2791719,James Cameron,"Actor 129, Actor 63, Actor 149, Actor 62",205531666,189
+Movie 439,2006,Family,8.0,1418352,Wes Anderson,"Actor 31, Actor 99",210995840,213
+Movie 440,1984,Western,9.0,3226059,Joss Whedon,"Actor 44, Actor 182, Actor 121",141348936,216
+Movie 441,1979,Documentary,6.1,4986889,Christopher Nolan,"Actor 139, Actor 109, Actor 98",286191128,152
+Movie 442,1998,War,5.5,4357414,Joss Whedon,"Actor 190, Actor 28, Actor 129, Actor 41, Actor 138",299397158,204
+Movie 443,2000,Romance,8.8,4842171,Tim Burton,"Actor 129, Actor 134",263309100,90
+Movie 444,2023,Crime,7.0,4363646,Peter Jackson,"Actor 36, Actor 39, Actor 127, Actor 143, Actor 152",150926475,166
+Movie 445,2009,Music,7.4,1323376,Quentin Tarantino,"Actor 111, Actor 95",101039765,189
+Movie 446,1972,Romance,5.1,4088142,David Fincher,"Actor 135, Actor 34, Actor 11",217290995,197
+Movie 447,2020,Adventure,9.3,3918096,David Fincher,"Actor 136, Actor 132, Actor 145, Actor 55, Actor 47",215048925,194
+Movie 448,1978,Comedy,5.7,1543020,Steven Spielberg,"Actor 183, Actor 8, Actor 81",286475426,144
+Movie 449,2019,Horror,6.3,3605804,David Fincher,"Actor 156, Actor 138, Actor 122, Actor 4, Actor 34",80375974,121
+Movie 450,2013,Family,7.2,3104131,Martin Scorsese,"Actor 123, Actor 110, Actor 144",33635319,97
+Movie 451,1971,War,8.9,3065726,David Fincher,"Actor 53, Actor 16",207358116,192
+Movie 452,1995,Documentary,9.3,3064057,David Fincher,"Actor 82, Actor 14, Actor 162, Actor 113",201532230,121
+Movie 453,2005,Documentary,7.2,1101207,Wes Anderson,"Actor 135, Actor 140, Actor 83, Actor 106",129147611,135
+Movie 454,1979,Crime,8.6,4702022,Francis Ford Coppola,"Actor 34, Actor 110",274878489,162
+Movie 455,1990,Horror,9.4,3330601,Christopher Nolan,"Actor 121, Actor 97",235533248,123
+Movie 456,1999,Thriller,9.4,1174657,James Cameron,"Actor 56, Actor 40, Actor 51, Actor 105",35572970,219
+Movie 457,1992,Sport,5.4,4197195,Steven Spielberg,"Actor 6, Actor 106, Actor 100",197139844,94
+Movie 458,1973,Comedy,9.2,4287785,Wes Anderson,"Actor 116, Actor 17",167488667,132
+Movie 459,1973,War,6.4,3340836,Guy Ritchie,"Actor 48, Actor 124, Actor 93",259126802,213
+Movie 460,1983,Adventure,7.8,1423369,Francis Ford Coppola,"Actor 79, Actor 144",242961157,131
+Movie 461,2024,Mystery,7.0,1068514,David Fincher,"Actor 39, Actor 125, Actor 59, Actor 7, Actor 68",261118672,157
+Movie 462,1979,Thriller,5.0,772077,Guy Ritchie,"Actor 124, Actor 142, Actor 162, Actor 6",206052738,139
+Movie 463,1991,Mystery,5.3,3508143,Peter Jackson,"Actor 64, Actor 177, Actor 170, Actor 44, Actor 84",138713253,147
+Movie 464,2011,Fantasy,8.2,2291788,Guy Ritchie,"Actor 7, Actor 66, Actor 107",224092967,86
+Movie 465,1973,Family,8.6,2174863,Peter Jackson,"Actor 115, Actor 94, Actor 158",127990632,143
+Movie 466,2012,Sport,9.3,3816514,Tim Burton,"Actor 116, Actor 80, Actor 142",68385059,201
+Movie 467,1999,Sci-Fi,8.0,3869475,Ron Howard,"Actor 109, Actor 83, Actor 163, Actor 134, Actor 105",118304573,139
+Movie 468,1988,Adventure,6.8,2196644,Clint Eastwood,"Actor 152, Actor 161",62819225,171
+Movie 469,1987,Adventure,7.1,3788830,Francis Ford Coppola,"Actor 26, Actor 87, Actor 193, Actor 157",207792143,118
+Movie 470,2000,Music,7.7,714025,Martin Scorsese,"Actor 168, Actor 181, Actor 66, Actor 12, Actor 53",233700215,189
+Movie 471,1976,Comedy,8.3,4266509,Steven Spielberg,"Actor 16, Actor 150, Actor 52",57721295,170
+Movie 472,1983,Drama,9.1,4373936,Quentin Tarantino,"Actor 49, Actor 122, Actor 135, Actor 80, Actor 95",233825839,199
+Movie 473,1997,Sport,8.4,4250808,James Cameron,"Actor 96, Actor 5, Actor 138, Actor 37",50757604,208
+Movie 474,2016,Romance,8.3,2289758,Steven Spielberg,"Actor 65, Actor 131, Actor 36",107655700,166
+Movie 475,2023,Sci-Fi,8.3,2584211,Tim Burton,"Actor 62, Actor 75, Actor 164, Actor 89",121605000,211
+Movie 476,2022,Fantasy,9.4,2671281,Tim Burton,"Actor 14, Actor 195, Actor 27",214704199,187
+Movie 477,1985,War,8.9,2097842,Martin Scorsese,"Actor 65, Actor 51, Actor 178, Actor 199",187780290,195
+Movie 478,2019,Adventure,9.3,2339218,Peter Jackson,"Actor 116, Actor 12, Actor 96, Actor 73",7350728,115
+Movie 479,1983,Family,5.2,1030599,James Cameron,"Actor 79, Actor 104",80970141,113
+Movie 480,2022,Mystery,8.5,251439,Steven Spielberg,"Actor 193, Actor 26",232703721,174
+Movie 481,1990,Sport,8.0,1671307,James Cameron,"Actor 22, Actor 12",235844735,216
+Movie 482,2018,Action,8.9,1393025,Ron Howard,"Actor 186, Actor 151, Actor 166, Actor 115, Actor 7",276900887,182
+Movie 483,1995,Horror,6.0,4854830,Quentin Tarantino,"Actor 85, Actor 105, Actor 108, Actor 160",119882836,124
+Movie 484,1977,Animation,8.9,1768685,Ridley Scott,"Actor 143, Actor 61, Actor 58, Actor 129",138048251,164
+Movie 485,1994,History,8.9,1210524,Steven Spielberg,"Actor 113, Actor 59, Actor 129, Actor 189, Actor 44",17356368,154
+Movie 486,2004,Horror,6.6,1444358,Peter Jackson,"Actor 188, Actor 136, Actor 191",189926686,205
+Movie 487,1982,Mystery,8.1,59682,Ridley Scott,"Actor 157, Actor 63",86264738,169
+Movie 488,1988,Crime,6.0,1700834,Guy Ritchie,"Actor 1, Actor 3, Actor 173, Actor 54",138719620,192
+Movie 489,2013,Horror,9.2,3698357,Quentin Tarantino,"Actor 144, Actor 66, Actor 100",237354205,114
+Movie 490,2018,Drama,8.6,3120653,Martin Scorsese,"Actor 58, Actor 196",205896838,180
+Movie 491,1977,Thriller,7.8,3204537,Quentin Tarantino,"Actor 34, Actor 40",215562620,175
+Movie 492,2009,Action,5.3,2300559,Quentin Tarantino,"Actor 30, Actor 2, Actor 79, Actor 153",272667029,106
+Movie 493,2015,Mystery,6.8,1046665,Steven Spielberg,"Actor 8, Actor 137",105312873,172
+Movie 494,1971,Music,6.8,1312297,Joss Whedon,"Actor 5, Actor 10, Actor 93, Actor 184, Actor 50",292954951,107
+Movie 495,1991,Crime,6.3,4142822,Tim Burton,"Actor 76, Actor 3, Actor 56, Actor 6, Actor 83",263789615,153
+Movie 496,2010,Family,6.6,766517,Francis Ford Coppola,"Actor 178, Actor 101, Actor 169",226928545,128
+Movie 497,1983,Thriller,8.3,1694799,Ron Howard,"Actor 17, Actor 112, Actor 190, Actor 27",78182552,111
+Movie 498,2011,Thriller,8.7,2861058,Steven Spielberg,"Actor 196, Actor 96",92114380,118
+Movie 499,1970,Mystery,5.8,3845904,Peter Jackson,"Actor 94, Actor 87",136896143,200
+Movie 500,1973,Comedy,5.1,443971,Peter Jackson,"Actor 10, Actor 178, Actor 138",82003345,142
+Movie 501,2016,Romance,8.2,1299930,Peter Jackson,"Actor 131, Actor 63, Actor 75",175640558,210
+Movie 502,1983,Action,5.4,3473071,James Cameron,"Actor 23, Actor 121, Actor 52, Actor 101, Actor 75",218966747,213
+Movie 503,2009,Crime,8.6,1855769,Steven Spielberg,"Actor 5, Actor 37, Actor 128, Actor 126",221666850,100
+Movie 504,2020,Sci-Fi,5.1,2495734,Christopher Nolan,"Actor 109, Actor 95, Actor 33, Actor 65, Actor 154",99157295,203
+Movie 505,1986,Sport,7.3,100112,James Cameron,"Actor 146, Actor 87",136327975,152
+Movie 506,2002,Mystery,8.6,2937263,Ridley Scott,"Actor 30, Actor 84, Actor 65",52377830,188
+Movie 507,2021,Thriller,6.9,4638063,Joss Whedon,"Actor 119, Actor 188, Actor 167, Actor 6",272108777,202
+Movie 508,1990,Horror,9.5,3385798,Christopher Nolan,"Actor 16, Actor 158, Actor 84, Actor 50, Actor 117",163329988,110
+Movie 509,2018,Drama,6.9,3715821,Quentin Tarantino,"Actor 75, Actor 143",96535678,142
+Movie 510,1995,Music,8.8,1543649,David Fincher,"Actor 158, Actor 170, Actor 106",48131147,122
+Movie 511,1970,Fantasy,5.0,578874,Francis Ford Coppola,"Actor 104, Actor 37, Actor 67",58504197,131
+Movie 512,1996,Adventure,8.3,4208512,Peter Jackson,"Actor 68, Actor 145, Actor 18, Actor 114, Actor 182",289352371,133
+Movie 513,2008,Crime,7.9,664997,Clint Eastwood,"Actor 26, Actor 53, Actor 118",57546315,122
+Movie 514,1988,Fantasy,7.1,944437,Ron Howard,"Actor 165, Actor 189",197700509,101
+Movie 515,2000,Sport,7.1,4380672,Ron Howard,"Actor 17, Actor 155, Actor 181",168413576,172
+Movie 516,1993,Mystery,9.5,1505682,Christopher Nolan,"Actor 53, Actor 129",93267808,85
+Movie 517,2014,Action,7.1,4025196,Guy Ritchie,"Actor 158, Actor 135, Actor 97, Actor 104",135837424,178
+Movie 518,1993,Fantasy,5.3,1872990,Christopher Nolan,"Actor 191, Actor 50",108877784,166
+Movie 519,2000,Action,8.3,4333887,Quentin Tarantino,"Actor 101, Actor 106, Actor 128, Actor 127, Actor 139",123249380,209
+Movie 520,2022,Animation,5.2,4640418,Tim Burton,"Actor 38, Actor 189",279315438,166
+Movie 521,2009,Mystery,6.8,2178234,Wes Anderson,"Actor 112, Actor 140",109619274,130
+Movie 522,1990,War,6.4,1369677,Francis Ford Coppola,"Actor 183, Actor 100, Actor 13, Actor 153, Actor 87",134728629,142
+Movie 523,1973,Animation,8.0,2591625,Francis Ford Coppola,"Actor 163, Actor 91, Actor 125, Actor 85",265612155,83
+Movie 524,2003,Documentary,7.7,2039937,Guy Ritchie,"Actor 80, Actor 3, Actor 187",144202055,146
+Movie 525,2003,Fantasy,6.0,2343520,Quentin Tarantino,"Actor 40, Actor 119, Actor 143",153465691,216
+Movie 526,1995,War,6.4,4843045,Martin Scorsese,"Actor 82, Actor 65, Actor 76, Actor 194, Actor 47",189787320,124
+Movie 527,2009,History,7.0,1582287,Martin Scorsese,"Actor 197, Actor 111, Actor 61",124044175,206
+Movie 528,2003,Western,5.5,3384576,Francis Ford Coppola,"Actor 124, Actor 139, Actor 152, Actor 60",144428055,131
+Movie 529,2006,Thriller,9.3,1827396,Quentin Tarantino,"Actor 177, Actor 60, Actor 165",61779354,173
+Movie 530,2016,Western,6.0,3382604,Guy Ritchie,"Actor 37, Actor 137, Actor 13, Actor 21, Actor 118",228695016,183
+Movie 531,1973,Music,8.4,2312161,Francis Ford Coppola,"Actor 161, Actor 107, Actor 130, Actor 90",96484700,82
+Movie 532,1997,Fantasy,8.2,4525536,James Cameron,"Actor 51, Actor 182, Actor 30",214196489,211
+Movie 533,1986,Mystery,6.3,4398085,Wes Anderson,"Actor 54, Actor 77, Actor 108, Actor 182",6102460,94
+Movie 534,1973,History,9.2,1514288,Clint Eastwood,"Actor 103, Actor 140, Actor 18, Actor 102, Actor 150",221682007,172
+Movie 535,2011,History,8.9,515582,Clint Eastwood,"Actor 153, Actor 126, Actor 188",211603188,115
+Movie 536,1990,Sci-Fi,6.1,432502,Quentin Tarantino,"Actor 180, Actor 162, Actor 9, Actor 35",270033383,126
+Movie 537,1983,Documentary,5.0,1546796,Martin Scorsese,"Actor 161, Actor 62, Actor 174, Actor 80",35831976,130
+Movie 538,2022,Action,8.1,4024304,Wes Anderson,"Actor 86, Actor 103, Actor 96, Actor 128",53187973,160
+Movie 539,2022,Mystery,5.3,3622618,Ron Howard,"Actor 140, Actor 99, Actor 170",121185987,179
+Movie 540,1987,Mystery,7.3,532575,Francis Ford Coppola,"Actor 65, Actor 142, Actor 43",143125999,115
+Movie 541,2012,Horror,5.1,4194503,Wes Anderson,"Actor 71, Actor 188",294234932,99
+Movie 542,2020,Crime,5.4,3005745,Quentin Tarantino,"Actor 182, Actor 189, Actor 4",79002863,163
+Movie 543,2003,Western,6.0,472481,Wes Anderson,"Actor 137, Actor 140, Actor 193, Actor 37",3728035,163
+Movie 544,1998,Comedy,5.4,4161337,James Cameron,"Actor 76, Actor 67, Actor 36, Actor 20",196304143,99
+Movie 545,2023,Romance,8.3,4499646,Martin Scorsese,"Actor 36, Actor 55, Actor 132, Actor 85, Actor 49",200623318,106
+Movie 546,1976,Adventure,8.8,2266852,Martin Scorsese,"Actor 189, Actor 173",30501267,206
+Movie 547,1983,Horror,8.9,403326,Peter Jackson,"Actor 35, Actor 69, Actor 13",100634190,137
+Movie 548,2011,Romance,7.5,1725811,Tim Burton,"Actor 185, Actor 20",189855422,127
+Movie 549,1974,Comedy,8.7,1530173,Ridley Scott,"Actor 118, Actor 9",69547935,147
+Movie 550,2018,Thriller,7.5,4813759,Quentin Tarantino,"Actor 194, Actor 101, Actor 35, Actor 99",59430109,100
+Movie 551,1999,Action,5.5,2974485,Wes Anderson,"Actor 45, Actor 79, Actor 167",81784663,120
+Movie 552,1992,History,8.7,3489759,David Fincher,"Actor 145, Actor 13, Actor 143, Actor 82, Actor 131",288410604,152
+Movie 553,2025,Horror,6.1,4342227,Clint Eastwood,"Actor 113, Actor 92, Actor 116",72576052,114
+Movie 554,2024,Action,7.5,4939209,Martin Scorsese,"Actor 177, Actor 102, Actor 153",246172604,180
+Movie 555,1996,Music,6.1,4487262,David Fincher,"Actor 50, Actor 60, Actor 118",104423669,194
+Movie 556,1995,Adventure,7.7,3069311,Steven Spielberg,"Actor 110, Actor 167, Actor 92, Actor 144, Actor 34",20453692,140
+Movie 557,1980,Western,6.5,2465946,Quentin Tarantino,"Actor 81, Actor 43, Actor 199",97922800,211
+Movie 558,2023,War,7.3,4071617,Christopher Nolan,"Actor 141, Actor 137, Actor 131, Actor 129, Actor 164",179379769,90
+Movie 559,1992,Documentary,7.2,1002634,Ron Howard,"Actor 27, Actor 150",257380786,191
+Movie 560,1993,Fantasy,8.4,4948129,Steven Spielberg,"Actor 182, Actor 86, Actor 84",173647920,185
+Movie 561,2002,Fantasy,7.5,1274248,Ridley Scott,"Actor 131, Actor 83, Actor 197, Actor 141",164258649,85
+Movie 562,1974,Romance,6.4,804771,Ron Howard,"Actor 178, Actor 145, Actor 110, Actor 165",15824339,175
+Movie 563,2010,Sport,6.4,2911233,James Cameron,"Actor 141, Actor 162, Actor 78",66828871,218
+Movie 564,2011,Crime,6.5,3220275,Guy Ritchie,"Actor 62, Actor 119",3450478,183
+Movie 565,1996,History,8.0,4881459,Steven Spielberg,"Actor 58, Actor 140, Actor 187, Actor 97",287684471,175
+Movie 566,1990,Music,9.0,3757353,Quentin Tarantino,"Actor 170, Actor 74",102818019,104
+Movie 567,2019,Drama,5.9,1831259,Christopher Nolan,"Actor 35, Actor 61, Actor 149, Actor 103, Actor 14",287091887,134
+Movie 568,1995,Animation,6.7,3744767,Quentin Tarantino,"Actor 6, Actor 38, Actor 17, Actor 139, Actor 32",75422709,97
+Movie 569,1994,Thriller,7.2,4711118,Martin Scorsese,"Actor 63, Actor 80, Actor 170",34798606,88
+Movie 570,1984,Fantasy,9.4,4690229,Ridley Scott,"Actor 77, Actor 33, Actor 168, Actor 71, Actor 32",104273036,139
+Movie 571,2022,Family,7.4,3125187,Ron Howard,"Actor 59, Actor 134, Actor 166, Actor 76, Actor 139",242675906,91
+Movie 572,1996,Mystery,6.1,4293552,Quentin Tarantino,"Actor 19, Actor 142, Actor 47, Actor 127, Actor 176",130759606,108
+Movie 573,1999,Fantasy,8.1,3719875,Francis Ford Coppola,"Actor 136, Actor 6, Actor 91, Actor 7",5606318,212
+Movie 574,2014,Family,5.7,842770,Quentin Tarantino,"Actor 79, Actor 7",148654410,91
+Movie 575,2017,Fantasy,6.5,2574906,David Fincher,"Actor 170, Actor 169, Actor 179, Actor 64",13904014,137
+Movie 576,2005,Comedy,5.2,1557183,Tim Burton,"Actor 60, Actor 74",211924424,174
+Movie 577,2019,Adventure,8.5,2130358,Ron Howard,"Actor 176, Actor 144",270229660,116
+Movie 578,1990,Family,5.3,4931033,Christopher Nolan,"Actor 27, Actor 109",106207374,112
+Movie 579,1997,History,5.3,4967465,Christopher Nolan,"Actor 168, Actor 84, Actor 50",287477853,170
+Movie 580,2016,History,6.9,4232879,Guy Ritchie,"Actor 136, Actor 6, Actor 80, Actor 82",178260858,105
+Movie 581,1995,Animation,8.2,89676,Francis Ford Coppola,"Actor 94, Actor 73",147229948,174
+Movie 582,2008,Adventure,6.1,3989964,Tim Burton,"Actor 103, Actor 110, Actor 148, Actor 162, Actor 58",225166896,137
+Movie 583,2000,Sport,7.4,4376669,Guy Ritchie,"Actor 15, Actor 97",161681830,81
+Movie 584,1999,Sport,7.5,3692030,Wes Anderson,"Actor 116, Actor 79, Actor 153",250543088,204
+Movie 585,2016,Drama,5.9,4447668,James Cameron,"Actor 193, Actor 18, Actor 50",22094880,108
+Movie 586,2010,Fantasy,7.4,3734384,Guy Ritchie,"Actor 46, Actor 43, Actor 59",232508285,83
+Movie 587,2021,Drama,8.0,3783749,Quentin Tarantino,"Actor 175, Actor 90, Actor 95, Actor 83",195135855,100
+Movie 588,1972,Adventure,7.9,2640310,Peter Jackson,"Actor 186, Actor 27, Actor 87",124028206,112
+Movie 589,1983,Fantasy,5.2,3921044,Clint Eastwood,"Actor 195, Actor 107, Actor 21",162398632,216
+Movie 590,1994,Music,5.2,1468045,Guy Ritchie,"Actor 50, Actor 61, Actor 29, Actor 194",166679302,191
+Movie 591,2003,Horror,9.3,80255,James Cameron,"Actor 1, Actor 122, Actor 184",235805404,181
+Movie 592,1987,Music,8.0,1253071,Francis Ford Coppola,"Actor 50, Actor 60",263897125,201
+Movie 593,2011,Action,9.2,35497,Guy Ritchie,"Actor 78, Actor 46, Actor 34",251584792,196
+Movie 594,2007,War,8.2,847054,Francis Ford Coppola,"Actor 80, Actor 148",110794826,219
+Movie 595,2014,Adventure,6.6,3773300,Tim Burton,"Actor 117, Actor 27, Actor 21, Actor 31",246495413,129
+Movie 596,1974,Sci-Fi,8.2,154460,Clint Eastwood,"Actor 194, Actor 56",216742417,85
+Movie 597,1973,Sport,7.6,3069982,James Cameron,"Actor 30, Actor 172, Actor 45, Actor 60",126830516,134
+Movie 598,1998,Fantasy,6.4,3733536,Steven Spielberg,"Actor 124, Actor 186",191710313,201
+Movie 599,1970,Documentary,5.4,59164,Tim Burton,"Actor 56, Actor 108",298027403,142
+Movie 600,2018,Adventure,7.6,1345733,Francis Ford Coppola,"Actor 50, Actor 23, Actor 67, Actor 16, Actor 115",195747421,103
+Movie 601,1976,Romance,6.2,4568591,Clint Eastwood,"Actor 187, Actor 81, Actor 138, Actor 22",214786275,107
+Movie 602,1979,Crime,5.1,2841024,Christopher Nolan,"Actor 143, Actor 157, Actor 153",189842325,99
+Movie 603,2025,Horror,9.2,1638672,Quentin Tarantino,"Actor 79, Actor 62, Actor 146",232484073,158
+Movie 604,1974,Animation,7.0,633012,David Fincher,"Actor 118, Actor 93, Actor 45",95893891,201
+Movie 605,2010,History,5.8,3973461,Francis Ford Coppola,"Actor 68, Actor 114",142945576,200
+Movie 606,2013,Crime,5.4,1714123,Christopher Nolan,"Actor 109, Actor 41, Actor 70, Actor 132",230828139,180
+Movie 607,2011,Documentary,6.7,3635420,Martin Scorsese,"Actor 20, Actor 189, Actor 106, Actor 62, Actor 135",48633014,113
+Movie 608,2022,Mystery,5.3,2737950,Peter Jackson,"Actor 167, Actor 154",144301485,192
+Movie 609,1983,Romance,5.8,514876,Quentin Tarantino,"Actor 29, Actor 65, Actor 159",61207757,102
+Movie 610,1975,Thriller,9.5,3750622,Quentin Tarantino,"Actor 147, Actor 60, Actor 179",173806120,141
+Movie 611,1996,Horror,6.3,1502851,Joss Whedon,"Actor 28, Actor 67",182588204,215
+Movie 612,1992,Romance,5.7,2937368,Joss Whedon,"Actor 187, Actor 139, Actor 70",292428447,140
+Movie 613,2023,Animation,7.4,1288254,Ridley Scott,"Actor 63, Actor 121, Actor 64",110681134,182
+Movie 614,2009,Thriller,5.9,2658188,Martin Scorsese,"Actor 71, Actor 193",287056053,88
+Movie 615,1977,Music,6.5,771844,Steven Spielberg,"Actor 176, Actor 178, Actor 88, Actor 72, Actor 145",247099319,104
+Movie 616,1973,History,7.2,3354338,Joss Whedon,"Actor 94, Actor 190",105134162,93
+Movie 617,1981,Sci-Fi,6.5,810917,Quentin Tarantino,"Actor 157, Actor 127, Actor 93, Actor 86, Actor 66",246157298,210
+Movie 618,2002,Thriller,8.4,4112078,Tim Burton,"Actor 24, Actor 15, Actor 1, Actor 43",259351270,136
+Movie 619,2025,Sci-Fi,6.8,3170368,Ron Howard,"Actor 120, Actor 75, Actor 160",187749981,163
+Movie 620,2006,Documentary,5.8,904019,Peter Jackson,"Actor 119, Actor 113, Actor 41",190691476,106
+Movie 621,2009,Music,7.7,713470,David Fincher,"Actor 161, Actor 61",207276798,218
+Movie 622,1985,Sci-Fi,5.2,2866246,Tim Burton,"Actor 58, Actor 191, Actor 178, Actor 123, Actor 57",253999922,158
+Movie 623,1978,Drama,7.0,1829963,Martin Scorsese,"Actor 108, Actor 84, Actor 145",106199001,87
+Movie 624,2022,Romance,5.4,3622911,Clint Eastwood,"Actor 133, Actor 171, Actor 6, Actor 95, Actor 26",27166185,203
+Movie 625,1987,Documentary,7.3,229135,Ron Howard,"Actor 66, Actor 193, Actor 149, Actor 174, Actor 16",203803300,138
+Movie 626,1993,Animation,5.7,171948,Tim Burton,"Actor 77, Actor 78",91017453,191
+Movie 627,1993,Family,8.9,2882708,Steven Spielberg,"Actor 17, Actor 55, Actor 116",3764683,205
+Movie 628,2003,Mystery,7.3,3768177,Wes Anderson,"Actor 9, Actor 164, Actor 93",224316831,187
+Movie 629,1981,Sci-Fi,7.5,3467184,Steven Spielberg,"Actor 189, Actor 130, Actor 168, Actor 139",47741531,129
+Movie 630,1996,Drama,8.5,2248224,Quentin Tarantino,"Actor 108, Actor 38, Actor 163, Actor 13",194643830,128
+Movie 631,1994,Drama,6.6,1774820,David Fincher,"Actor 74, Actor 77, Actor 136, Actor 122",290168621,111
+Movie 632,1974,Fantasy,5.4,627217,Francis Ford Coppola,"Actor 169, Actor 132, Actor 76, Actor 11, Actor 75",241289555,218
+Movie 633,1982,Animation,5.5,2867844,Peter Jackson,"Actor 129, Actor 26, Actor 50",99730687,179
+Movie 634,2020,Sci-Fi,7.1,1095551,Joss Whedon,"Actor 130, Actor 151, Actor 77",60690174,191
+Movie 635,1989,Thriller,8.0,2793582,Wes Anderson,"Actor 196, Actor 98, Actor 117, Actor 77",77241257,131
+Movie 636,1998,Adventure,8.1,4569929,Ron Howard,"Actor 137, Actor 12, Actor 4, Actor 132, Actor 86",146583940,113
+Movie 637,2011,Crime,7.3,741891,Peter Jackson,"Actor 158, Actor 172, Actor 34",169305957,97
+Movie 638,1986,Thriller,7.3,278335,Christopher Nolan,"Actor 34, Actor 26, Actor 180, Actor 128",126038128,106
+Movie 639,2018,Western,7.4,405783,Steven Spielberg,"Actor 123, Actor 171, Actor 19, Actor 164, Actor 188",181953112,209
+Movie 640,1977,Action,5.7,2283144,Ridley Scott,"Actor 105, Actor 128, Actor 21",242812105,197
+Movie 641,1989,Fantasy,5.1,4573036,Francis Ford Coppola,"Actor 6, Actor 42",269534168,133
+Movie 642,2011,Crime,7.7,4545554,Guy Ritchie,"Actor 102, Actor 187",216514844,110
+Movie 643,2025,War,7.3,3360141,Steven Spielberg,"Actor 58, Actor 194",278525465,115
+Movie 644,1974,History,9.0,2407435,Joss Whedon,"Actor 30, Actor 24",282133431,96
+Movie 645,1983,Animation,8.0,1518158,Guy Ritchie,"Actor 131, Actor 13",131149885,212
+Movie 646,1978,Family,7.0,201043,Steven Spielberg,"Actor 141, Actor 142, Actor 85, Actor 38, Actor 99",122408501,199
+Movie 647,1992,Action,9.0,4935377,Francis Ford Coppola,"Actor 124, Actor 18, Actor 93",65297852,203
+Movie 648,2025,Family,8.5,4437278,Ridley Scott,"Actor 23, Actor 152, Actor 144, Actor 131",120141580,117
+Movie 649,2013,Mystery,8.2,4762318,Clint Eastwood,"Actor 44, Actor 163, Actor 86, Actor 131, Actor 108",236477377,215
+Movie 650,2001,Romance,6.4,4342539,Peter Jackson,"Actor 12, Actor 33, Actor 152",285829844,98
+Movie 651,1995,Action,5.7,2222123,Ridley Scott,"Actor 144, Actor 173",37998083,216
+Movie 652,1993,Family,5.7,4597625,Peter Jackson,"Actor 160, Actor 92, Actor 94",103910216,81
+Movie 653,2005,Thriller,8.3,2218456,Joss Whedon,"Actor 38, Actor 151, Actor 143, Actor 100",110768026,167
+Movie 654,1993,Action,7.3,4265076,David Fincher,"Actor 55, Actor 183, Actor 66, Actor 77, Actor 29",202554535,88
+Movie 655,1980,Action,5.6,1621352,Ron Howard,"Actor 21, Actor 162",225434881,116
+Movie 656,1997,Sci-Fi,5.1,4937134,Clint Eastwood,"Actor 129, Actor 153, Actor 140",246977239,92
+Movie 657,1987,Animation,6.0,967061,David Fincher,"Actor 144, Actor 191",136103381,145
+Movie 658,1999,Thriller,8.2,1493203,Peter Jackson,"Actor 180, Actor 58, Actor 26, Actor 129, Actor 157",18413729,82
+Movie 659,1970,Romance,5.3,3010502,Joss Whedon,"Actor 71, Actor 54, Actor 110",40549056,202
+Movie 660,2001,Comedy,8.9,2888165,David Fincher,"Actor 18, Actor 66, Actor 170, Actor 28",243577620,213
+Movie 661,2016,Romance,5.6,4670670,James Cameron,"Actor 144, Actor 129, Actor 81, Actor 31, Actor 57",203844710,98
+Movie 662,1984,Western,5.5,1399027,Tim Burton,"Actor 177, Actor 73, Actor 165, Actor 136",1536012,115
+Movie 663,1997,Music,7.7,425301,Tim Burton,"Actor 84, Actor 59, Actor 99, Actor 31, Actor 63",136044858,136
+Movie 664,2023,Drama,7.8,2023549,Christopher Nolan,"Actor 153, Actor 26",50896851,147
+Movie 665,1982,Romance,9.0,2359337,Clint Eastwood,"Actor 148, Actor 139, Actor 55, Actor 170",252456450,120
+Movie 666,1986,Thriller,7.6,1612023,Wes Anderson,"Actor 89, Actor 130, Actor 38, Actor 149, Actor 16",155408866,187
+Movie 667,2001,Music,6.8,1057536,Joss Whedon,"Actor 173, Actor 111, Actor 7, Actor 34, Actor 139",60657096,162
+Movie 668,2018,Thriller,8.2,3646637,Joss Whedon,"Actor 110, Actor 8, Actor 48, Actor 63, Actor 3",10460746,109
+Movie 669,2022,Family,8.2,3643468,Ridley Scott,"Actor 114, Actor 89, Actor 142",122027732,120
+Movie 670,2024,Crime,7.2,1527484,Christopher Nolan,"Actor 95, Actor 88, Actor 134",50396738,170
+Movie 671,2012,Horror,9.2,3156248,Joss Whedon,"Actor 111, Actor 60, Actor 126",193836463,176
+Movie 672,1971,War,8.5,2469480,Wes Anderson,"Actor 88, Actor 28, Actor 107",151340128,108
+Movie 673,1971,History,7.4,2948889,Ridley Scott,"Actor 183, Actor 47, Actor 138, Actor 156",79329250,101
+Movie 674,2002,Adventure,6.2,4152791,David Fincher,"Actor 180, Actor 120, Actor 194, Actor 56, Actor 84",53644442,146
+Movie 675,2020,Animation,6.7,4904292,Clint Eastwood,"Actor 193, Actor 119, Actor 168, Actor 195",145025129,159
+Movie 676,2010,History,5.6,460389,David Fincher,"Actor 112, Actor 80, Actor 130",72317717,113
+Movie 677,2020,Music,9.3,3713269,Tim Burton,"Actor 190, Actor 123, Actor 69",292545552,139
+Movie 678,1996,Fantasy,9.2,949034,Ron Howard,"Actor 79, Actor 24, Actor 147",222428925,89
+Movie 679,2017,War,5.8,4948226,Ron Howard,"Actor 121, Actor 3, Actor 170, Actor 158, Actor 99",157926970,135
+Movie 680,2008,Action,8.3,1847763,Joss Whedon,"Actor 199, Actor 131, Actor 188, Actor 72, Actor 141",28163021,205
+Movie 681,1999,Romance,5.9,4212414,Ridley Scott,"Actor 15, Actor 99",176999711,212
+Movie 682,1982,Family,8.4,2230002,Clint Eastwood,"Actor 70, Actor 59, Actor 21",190111974,171
+Movie 683,2022,Sport,9.4,889663,Christopher Nolan,"Actor 99, Actor 108",277821149,128
+Movie 684,1998,Thriller,8.3,2300731,Steven Spielberg,"Actor 39, Actor 9, Actor 55, Actor 7",45313230,84
+Movie 685,2013,Drama,9.0,3218692,Martin Scorsese,"Actor 198, Actor 145, Actor 62, Actor 96, Actor 37",159747265,106
+Movie 686,2022,Romance,7.5,2954182,Francis Ford Coppola,"Actor 195, Actor 172, Actor 163, Actor 48, Actor 27",160072675,160
+Movie 687,2010,Sport,5.2,1746454,Clint Eastwood,"Actor 125, Actor 88, Actor 128",205394606,157
+Movie 688,1974,War,7.4,4537422,Joss Whedon,"Actor 64, Actor 11, Actor 151, Actor 21, Actor 69",210577540,115
+Movie 689,2025,Adventure,6.0,3274246,Ridley Scott,"Actor 29, Actor 144, Actor 61",182820039,116
+Movie 690,1985,Horror,7.1,213782,Peter Jackson,"Actor 174, Actor 111",252831636,215
+Movie 691,1970,Music,8.9,412319,Peter Jackson,"Actor 48, Actor 190, Actor 184, Actor 79, Actor 26",175203060,160
+Movie 692,2006,Western,7.4,2840067,Steven Spielberg,"Actor 122, Actor 152",197216748,82
+Movie 693,1994,Fantasy,6.0,3426303,Martin Scorsese,"Actor 195, Actor 120",110290713,219
+Movie 694,1978,Crime,6.5,2603032,Ron Howard,"Actor 19, Actor 165, Actor 17",161753399,123
+Movie 695,1987,Music,5.3,1710167,Francis Ford Coppola,"Actor 79, Actor 117, Actor 184, Actor 69, Actor 73",21236444,147
+Movie 696,1991,Comedy,6.3,3045369,Guy Ritchie,"Actor 37, Actor 45, Actor 7, Actor 151, Actor 159",124695570,86
+Movie 697,2024,Comedy,6.4,4744665,Christopher Nolan,"Actor 123, Actor 19, Actor 83, Actor 71",185002152,211
+Movie 698,1971,Drama,6.1,4253519,Martin Scorsese,"Actor 126, Actor 192",172816635,144
+Movie 699,2019,Comedy,7.9,2767276,Joss Whedon,"Actor 3, Actor 124, Actor 120, Actor 8",281310726,182
+Movie 700,1977,Documentary,8.9,4794983,Steven Spielberg,"Actor 144, Actor 8, Actor 96, Actor 158, Actor 151",74368643,102
+Movie 701,2003,Drama,6.3,4271218,Guy Ritchie,"Actor 116, Actor 128, Actor 133, Actor 90, Actor 134",121832482,165
+Movie 702,1984,Western,9.0,897792,Ron Howard,"Actor 104, Actor 134, Actor 2",65099318,137
+Movie 703,1985,Adventure,5.4,3205051,Quentin Tarantino,"Actor 136, Actor 155, Actor 83, Actor 197",173937087,183
+Movie 704,1995,Drama,7.7,2230497,Ridley Scott,"Actor 10, Actor 56, Actor 157, Actor 83",232273852,180
+Movie 705,2020,Animation,8.0,2418948,Quentin Tarantino,"Actor 188, Actor 163, Actor 86, Actor 99",254249553,123
+Movie 706,1995,Action,7.9,4248294,Peter Jackson,"Actor 127, Actor 80",78842121,108
+Movie 707,1987,Fantasy,7.5,4663391,Martin Scorsese,"Actor 37, Actor 90, Actor 65",198244503,205
+Movie 708,2014,Documentary,7.2,2772774,Wes Anderson,"Actor 39, Actor 6, Actor 160, Actor 101",175394989,173
+Movie 709,2015,Horror,8.7,4389287,Quentin Tarantino,"Actor 70, Actor 150, Actor 68, Actor 184, Actor 188",34769884,126
+Movie 710,2002,Sport,7.8,1469478,Quentin Tarantino,"Actor 135, Actor 142",174237440,166
+Movie 711,2002,Family,5.4,1793447,Peter Jackson,"Actor 44, Actor 21, Actor 174",87717673,158
+Movie 712,1987,Documentary,5.2,2662060,Quentin Tarantino,"Actor 165, Actor 18, Actor 149, Actor 196, Actor 85",44032783,201
+Movie 713,1999,Crime,9.5,4673659,Martin Scorsese,"Actor 83, Actor 149, Actor 36, Actor 96",1186809,91
+Movie 714,1977,Romance,6.4,4823536,Martin Scorsese,"Actor 17, Actor 34, Actor 59",189114435,170
+Movie 715,1997,Western,8.5,1948077,Francis Ford Coppola,"Actor 132, Actor 43, Actor 104",285766734,113
+Movie 716,1997,Thriller,8.5,2337073,Quentin Tarantino,"Actor 101, Actor 164",275142289,118
+Movie 717,2005,Adventure,6.1,4294423,Steven Spielberg,"Actor 65, Actor 15, Actor 58, Actor 168, Actor 145",232130266,220
+Movie 718,1986,War,7.2,3409120,Wes Anderson,"Actor 71, Actor 33, Actor 140, Actor 114",70181478,136
+Movie 719,2004,Adventure,7.9,4087350,David Fincher,"Actor 32, Actor 134, Actor 10",106968619,135
+Movie 720,2013,Action,8.2,1681893,Steven Spielberg,"Actor 119, Actor 5, Actor 125, Actor 92",161357276,88
+Movie 721,1999,Fantasy,9.0,873360,Christopher Nolan,"Actor 44, Actor 124",88330993,83
+Movie 722,2006,History,7.5,4973256,Clint Eastwood,"Actor 47, Actor 109, Actor 84, Actor 10",296778943,180
+Movie 723,2006,War,7.2,4018175,Guy Ritchie,"Actor 16, Actor 43, Actor 169",80104766,134
+Movie 724,1983,Animation,8.7,733448,Guy Ritchie,"Actor 4, Actor 5, Actor 41, Actor 151",4390616,197
+Movie 725,2025,Horror,6.8,2168054,Tim Burton,"Actor 164, Actor 67, Actor 89",79383656,152
+Movie 726,2017,Animation,7.0,1226685,Quentin Tarantino,"Actor 172, Actor 166, Actor 186",105537916,152
+Movie 727,1985,War,8.9,1026965,Martin Scorsese,"Actor 66, Actor 173, Actor 188, Actor 198",113480995,164
+Movie 728,1989,War,5.6,2787410,Tim Burton,"Actor 52, Actor 21, Actor 189, Actor 83, Actor 174",166215155,198
+Movie 729,2012,Adventure,7.9,112261,Clint Eastwood,"Actor 185, Actor 9, Actor 92, Actor 51",286769348,118
+Movie 730,1972,Mystery,5.7,550910,Steven Spielberg,"Actor 158, Actor 83",158188603,157
+Movie 731,1990,Adventure,9.4,878893,Martin Scorsese,"Actor 140, Actor 196",172507335,129
+Movie 732,1973,Family,7.1,4428837,Tim Burton,"Actor 148, Actor 172, Actor 42",8919949,184
+Movie 733,2018,Crime,6.7,1438266,Tim Burton,"Actor 18, Actor 132, Actor 2, Actor 179, Actor 93",60098850,119
+Movie 734,2020,War,8.7,4381267,Martin Scorsese,"Actor 119, Actor 63, Actor 175, Actor 111",91067169,140
+Movie 735,2017,Sci-Fi,9.1,1811025,Ron Howard,"Actor 134, Actor 138",46880290,122
+Movie 736,1999,Crime,5.1,2157130,Ridley Scott,"Actor 92, Actor 74",275161160,161
+Movie 737,1979,Family,7.3,822952,Tim Burton,"Actor 179, Actor 147",119523173,120
+Movie 738,2013,Horror,9.3,1135348,Clint Eastwood,"Actor 38, Actor 52, Actor 68",266341095,101
+Movie 739,1980,Family,9.4,1081562,Quentin Tarantino,"Actor 53, Actor 21, Actor 167, Actor 9, Actor 102",274231458,82
+Movie 740,1991,Romance,5.3,3049721,Clint Eastwood,"Actor 151, Actor 70, Actor 81, Actor 129",47572220,103
+Movie 741,2001,Romance,5.5,4792870,Wes Anderson,"Actor 32, Actor 72",1997094,184
+Movie 742,1999,Mystery,9.3,3786770,Clint Eastwood,"Actor 128, Actor 36, Actor 68, Actor 83, Actor 32",36874087,153
+Movie 743,1973,Romance,6.0,2330598,Francis Ford Coppola,"Actor 60, Actor 8, Actor 80, Actor 112",266398843,187
+Movie 744,2019,Comedy,7.1,4699408,Tim Burton,"Actor 140, Actor 167, Actor 95",93830889,219
+Movie 745,1981,Horror,6.3,4896476,Peter Jackson,"Actor 143, Actor 96, Actor 172, Actor 129",122140852,160
+Movie 746,1975,Adventure,7.5,3644263,Wes Anderson,"Actor 11, Actor 118, Actor 159",90777424,175
+Movie 747,2024,Horror,6.9,816381,Steven Spielberg,"Actor 138, Actor 91, Actor 124, Actor 22",179003102,181
+Movie 748,2011,Romance,6.9,534706,Ron Howard,"Actor 33, Actor 36, Actor 55, Actor 12",18836570,85
+Movie 749,2015,Thriller,8.6,3201764,Francis Ford Coppola,"Actor 128, Actor 153, Actor 39",30359578,193
+Movie 750,2010,History,9.4,4678240,Ridley Scott,"Actor 96, Actor 26",16544298,206
+Movie 751,2006,Thriller,6.5,1678495,Wes Anderson,"Actor 192, Actor 154, Actor 69, Actor 80",13836608,81
+Movie 752,1974,Romance,8.4,3028563,Steven Spielberg,"Actor 85, Actor 95, Actor 74, Actor 183, Actor 64",175685751,161
+Movie 753,2011,Animation,8.4,2783317,Guy Ritchie,"Actor 1, Actor 6",70721041,176
+Movie 754,2011,Family,5.6,648573,Clint Eastwood,"Actor 178, Actor 179, Actor 147",217712803,131
+Movie 755,1993,Adventure,5.7,4261744,Wes Anderson,"Actor 12, Actor 157, Actor 152, Actor 153, Actor 82",52944094,111
+Movie 756,2013,Western,7.7,1582179,Peter Jackson,"Actor 17, Actor 175",7966469,178
+Movie 757,1992,Western,5.4,3392936,Francis Ford Coppola,"Actor 95, Actor 15, Actor 19",2944352,201
+Movie 758,2014,War,8.6,235385,David Fincher,"Actor 4, Actor 178, Actor 67, Actor 120",236646002,174
+Movie 759,1977,Action,5.1,2052680,Tim Burton,"Actor 127, Actor 84",261795169,80
+Movie 760,1975,Sci-Fi,8.7,1822162,Clint Eastwood,"Actor 40, Actor 60",84410326,190
+Movie 761,1976,Music,6.7,702752,Christopher Nolan,"Actor 176, Actor 61, Actor 118",188417712,169
+Movie 762,1995,Animation,7.0,336124,Christopher Nolan,"Actor 84, Actor 99, Actor 150",15293118,196
+Movie 763,1973,Crime,7.0,4552664,Wes Anderson,"Actor 63, Actor 151, Actor 121, Actor 198",63233958,118
+Movie 764,2021,Drama,6.5,487037,Joss Whedon,"Actor 17, Actor 36",106099288,176
+Movie 765,2002,Animation,7.6,3665235,Joss Whedon,"Actor 60, Actor 159, Actor 143, Actor 42",41694117,156
+Movie 766,1971,Sport,5.5,2813772,Francis Ford Coppola,"Actor 108, Actor 89, Actor 162",92724323,107
+Movie 767,2012,Horror,5.6,1003933,Martin Scorsese,"Actor 171, Actor 74, Actor 199, Actor 9",144367768,147
+Movie 768,2020,Thriller,6.5,1201970,Quentin Tarantino,"Actor 32, Actor 35, Actor 29, Actor 49, Actor 71",293781181,180
+Movie 769,1975,Music,9.3,3596510,Peter Jackson,"Actor 14, Actor 119",298682029,178
+Movie 770,1975,Documentary,6.6,4337585,Peter Jackson,"Actor 135, Actor 132",238838323,84
+Movie 771,2001,Mystery,5.0,2699936,Christopher Nolan,"Actor 133, Actor 121, Actor 110",252712763,165
+Movie 772,1976,Sport,5.6,3157223,Guy Ritchie,"Actor 124, Actor 14, Actor 113",101604996,120
+Movie 773,1974,Comedy,6.6,3553520,Ridley Scott,"Actor 114, Actor 72, Actor 174",215372478,168
+Movie 774,2012,History,5.8,2673057,Francis Ford Coppola,"Actor 143, Actor 191, Actor 106, Actor 193",130424690,214
+Movie 775,2003,Family,6.0,3404387,James Cameron,"Actor 73, Actor 148",78301487,176
+Movie 776,1981,Animation,7.8,668783,James Cameron,"Actor 63, Actor 5, Actor 145, Actor 154, Actor 137",284565108,152
+Movie 777,2019,Sci-Fi,8.3,1669060,Tim Burton,"Actor 194, Actor 95, Actor 193, Actor 11",67218729,114
+Movie 778,1998,Thriller,9.0,202634,Francis Ford Coppola,"Actor 198, Actor 196",22132528,120
+Movie 779,1987,Family,6.6,4187662,Martin Scorsese,"Actor 42, Actor 9, Actor 180",272124779,162
+Movie 780,2005,Horror,5.7,3112213,Tim Burton,"Actor 11, Actor 12, Actor 189, Actor 38, Actor 51",290606543,113
+Movie 781,2014,Mystery,6.5,2438469,Wes Anderson,"Actor 199, Actor 111, Actor 70",252034726,92
+Movie 782,1980,War,7.5,1238814,Peter Jackson,"Actor 70, Actor 90, Actor 77",136658537,178
+Movie 783,2019,History,5.1,1911456,Steven Spielberg,"Actor 58, Actor 123, Actor 137, Actor 55, Actor 172",258885311,132
+Movie 784,1978,Thriller,7.7,4353507,Christopher Nolan,"Actor 98, Actor 71, Actor 78",141133640,211
+Movie 785,2005,Mystery,6.2,1291729,Peter Jackson,"Actor 130, Actor 18, Actor 40, Actor 155",160512582,102
+Movie 786,1995,Romance,6.8,1642792,Steven Spielberg,"Actor 106, Actor 56, Actor 28",282957299,181
+Movie 787,2016,Thriller,7.2,4486241,Steven Spielberg,"Actor 134, Actor 139, Actor 110, Actor 28",101318394,167
+Movie 788,1994,Documentary,8.4,4191709,Tim Burton,"Actor 162, Actor 98, Actor 3",32844169,173
+Movie 789,1978,Adventure,8.9,2826442,Peter Jackson,"Actor 124, Actor 139, Actor 146, Actor 123",72751467,137
+Movie 790,2024,Thriller,7.3,447726,Ridley Scott,"Actor 161, Actor 71",9956137,189
+Movie 791,2017,Documentary,7.0,2151530,Steven Spielberg,"Actor 141, Actor 194, Actor 165, Actor 111",60703095,179
+Movie 792,2025,Mystery,5.5,774708,Ridley Scott,"Actor 38, Actor 81, Actor 137, Actor 41, Actor 8",279001362,99
+Movie 793,1993,Drama,6.7,4803957,Ron Howard,"Actor 111, Actor 56",287504013,93
+Movie 794,2023,Family,6.2,1302388,Tim Burton,"Actor 148, Actor 98, Actor 44, Actor 6",248639041,191
+Movie 795,1978,Horror,8.5,753240,Quentin Tarantino,"Actor 52, Actor 195, Actor 76, Actor 150",257783944,148
+Movie 796,2008,Action,7.9,1665776,Martin Scorsese,"Actor 25, Actor 186",6205586,192
+Movie 797,2025,Thriller,7.5,786216,Clint Eastwood,"Actor 118, Actor 58, Actor 155",157417129,155
+Movie 798,1992,Horror,7.5,813397,Wes Anderson,"Actor 55, Actor 71, Actor 53",176493721,101
+Movie 799,2006,Crime,5.7,286979,Joss Whedon,"Actor 128, Actor 42, Actor 35, Actor 48, Actor 67",282181095,198
+Movie 800,2005,Thriller,9.1,2840441,Peter Jackson,"Actor 116, Actor 12, Actor 56, Actor 183, Actor 177",250867590,166
+Movie 801,2015,Drama,6.9,616451,Quentin Tarantino,"Actor 178, Actor 191, Actor 194, Actor 79, Actor 162",173088070,111
+Movie 802,1999,Documentary,7.0,3381975,Guy Ritchie,"Actor 87, Actor 33, Actor 62",122517494,114
+Movie 803,2006,Western,8.2,2113934,Ridley Scott,"Actor 36, Actor 195, Actor 153",232479047,215
+Movie 804,1994,War,5.3,3871519,Quentin Tarantino,"Actor 78, Actor 183",240883339,116
+Movie 805,1983,Thriller,9.4,1155946,Clint Eastwood,"Actor 167, Actor 66, Actor 151, Actor 145",138341970,175
+Movie 806,2021,Family,5.1,4365856,Joss Whedon,"Actor 2, Actor 127",56161385,84
+Movie 807,1993,Animation,5.0,3027272,James Cameron,"Actor 64, Actor 65, Actor 117, Actor 128",286782851,202
+Movie 808,2004,War,7.5,775138,Christopher Nolan,"Actor 158, Actor 188, Actor 116, Actor 112, Actor 77",156570345,181
+Movie 809,1976,Romance,8.5,1855063,Tim Burton,"Actor 149, Actor 90, Actor 117, Actor 188",64129813,169
+Movie 810,1970,History,6.4,1362130,Quentin Tarantino,"Actor 29, Actor 20",46828038,151
+Movie 811,1994,Fantasy,7.7,4436543,Peter Jackson,"Actor 139, Actor 127, Actor 51, Actor 17",23619755,106
+Movie 812,1996,Western,7.1,2529792,Ron Howard,"Actor 37, Actor 7, Actor 177, Actor 87",63577724,109
+Movie 813,1970,Crime,9.0,1311957,James Cameron,"Actor 165, Actor 79, Actor 27, Actor 200, Actor 87",99269987,125
+Movie 814,2013,Animation,8.0,2925068,Christopher Nolan,"Actor 100, Actor 102",184588544,201
+Movie 815,2025,History,8.5,225718,Peter Jackson,"Actor 110, Actor 63",258976588,146
+Movie 816,1987,Romance,6.1,1217088,Wes Anderson,"Actor 117, Actor 174",29036187,196
+Movie 817,1987,Sport,6.4,1502630,Joss Whedon,"Actor 23, Actor 157",98951495,154
+Movie 818,1979,Thriller,5.2,1511618,Joss Whedon,"Actor 149, Actor 43",88022479,157
+Movie 819,1988,Comedy,5.1,369080,Guy Ritchie,"Actor 163, Actor 50, Actor 165, Actor 107, Actor 182",156201630,204
+Movie 820,1995,Action,5.8,307532,James Cameron,"Actor 156, Actor 33, Actor 29, Actor 136, Actor 61",45241222,214
+Movie 821,2007,Family,8.7,2995351,Peter Jackson,"Actor 166, Actor 114, Actor 31, Actor 165",236165871,114
+Movie 822,1980,Sport,7.6,4046400,Ridley Scott,"Actor 139, Actor 189",146102318,179
+Movie 823,1979,History,8.8,1171643,Guy Ritchie,"Actor 62, Actor 188",251541057,136
+Movie 824,2024,Family,5.7,683771,Clint Eastwood,"Actor 92, Actor 41, Actor 56, Actor 12, Actor 135",205660085,117
+Movie 825,2023,History,5.8,600402,Clint Eastwood,"Actor 115, Actor 149",201891930,174
+Movie 826,1976,Mystery,5.1,2181945,Martin Scorsese,"Actor 156, Actor 53",248747505,113
+Movie 827,1993,Thriller,8.2,1638356,Ron Howard,"Actor 195, Actor 36, Actor 184, Actor 111, Actor 72",253895606,168
+Movie 828,1975,Documentary,8.4,1657116,James Cameron,"Actor 184, Actor 151",147712829,91
+Movie 829,2008,Animation,7.4,4813615,David Fincher,"Actor 184, Actor 1, Actor 53, Actor 102",128104599,138
+Movie 830,2001,Western,9.4,4678993,Quentin Tarantino,"Actor 139, Actor 105, Actor 23, Actor 9",197667740,211
+Movie 831,2025,History,7.8,2172131,Wes Anderson,"Actor 38, Actor 104, Actor 186",179885444,95
+Movie 832,1979,Romance,7.0,4572102,Christopher Nolan,"Actor 138, Actor 183, Actor 77, Actor 170, Actor 94",228984489,84
+Movie 833,2004,Thriller,5.6,1007509,Peter Jackson,"Actor 121, Actor 80, Actor 76, Actor 114, Actor 22",164075962,172
+Movie 834,1985,Family,9.4,4794113,Ron Howard,"Actor 92, Actor 22, Actor 87, Actor 148",298530734,176
+Movie 835,2019,Comedy,5.7,3078438,Peter Jackson,"Actor 162, Actor 68, Actor 159, Actor 83, Actor 157",219069226,117
+Movie 836,1976,Music,7.2,1007651,Ridley Scott,"Actor 109, Actor 30, Actor 145, Actor 170, Actor 45",163289934,114
+Movie 837,1971,War,7.9,2943965,James Cameron,"Actor 198, Actor 57, Actor 30, Actor 183",70625045,90
+Movie 838,2014,History,8.6,857055,Clint Eastwood,"Actor 95, Actor 51, Actor 153, Actor 85",145195756,189
+Movie 839,1978,Crime,6.4,2167398,Peter Jackson,"Actor 9, Actor 119, Actor 56, Actor 62",234183905,135
+Movie 840,1980,Action,9.1,4985541,Christopher Nolan,"Actor 55, Actor 4",214121613,161
+Movie 841,1976,Sci-Fi,9.5,493248,Peter Jackson,"Actor 89, Actor 15, Actor 144, Actor 125",187897355,89
+Movie 842,1979,Sport,7.0,1136551,Francis Ford Coppola,"Actor 87, Actor 17, Actor 57, Actor 14",219384293,210
+Movie 843,1991,Crime,9.0,3436231,Steven Spielberg,"Actor 67, Actor 181",178848054,121
+Movie 844,1980,Documentary,8.3,208375,Ridley Scott,"Actor 19, Actor 168",151040619,182
+Movie 845,2002,Comedy,7.1,3692747,Ron Howard,"Actor 30, Actor 141, Actor 181, Actor 69, Actor 152",36498672,185
+Movie 846,1983,Sport,7.3,2978913,Martin Scorsese,"Actor 191, Actor 17, Actor 72, Actor 88, Actor 65",256934531,122
+Movie 847,2017,Fantasy,8.6,3858223,Peter Jackson,"Actor 187, Actor 83, Actor 82, Actor 160",141890456,197
+Movie 848,1995,Adventure,9.2,3033809,Christopher Nolan,"Actor 7, Actor 5, Actor 171, Actor 119",241038620,149
+Movie 849,2024,Action,5.8,3493662,Christopher Nolan,"Actor 78, Actor 157, Actor 135",102001951,170
+Movie 850,2010,Fantasy,5.2,2005758,Quentin Tarantino,"Actor 197, Actor 115, Actor 37, Actor 81, Actor 62",83517047,106
+Movie 851,2022,Animation,7.4,2543071,Martin Scorsese,"Actor 183, Actor 179, Actor 87, Actor 153, Actor 120",269813943,109
+Movie 852,2025,Music,9.0,2207176,Martin Scorsese,"Actor 19, Actor 5, Actor 60, Actor 167",254473004,122
+Movie 853,2022,Romance,8.3,3095934,Ridley Scott,"Actor 78, Actor 180, Actor 179, Actor 71",274259162,192
+Movie 854,1970,Crime,5.9,390588,Quentin Tarantino,"Actor 189, Actor 25, Actor 8, Actor 79, Actor 147",77190511,135
+Movie 855,1990,Family,5.8,3537819,Francis Ford Coppola,"Actor 5, Actor 170, Actor 154, Actor 12",292931419,194
+Movie 856,1985,Sport,6.4,792047,David Fincher,"Actor 96, Actor 38, Actor 106",109210401,100
+Movie 857,1970,War,7.5,14212,Guy Ritchie,"Actor 183, Actor 44, Actor 94, Actor 89, Actor 170",186813258,107
+Movie 858,2007,Family,6.8,3469865,Quentin Tarantino,"Actor 56, Actor 33, Actor 58",77678162,179
+Movie 859,1985,Sci-Fi,5.7,3786846,Christopher Nolan,"Actor 38, Actor 144, Actor 119",172683283,147
+Movie 860,2009,Family,9.1,4706136,Joss Whedon,"Actor 100, Actor 111, Actor 139, Actor 146, Actor 76",181053182,202
+Movie 861,2009,Adventure,6.5,4826736,Ron Howard,"Actor 75, Actor 146, Actor 133",185787590,104
+Movie 862,1975,Fantasy,7.6,61078,Guy Ritchie,"Actor 53, Actor 4, Actor 109, Actor 80, Actor 81",73521663,220
+Movie 863,2024,Drama,6.8,4181066,Martin Scorsese,"Actor 11, Actor 145, Actor 151, Actor 43, Actor 10",193605805,129
+Movie 864,2013,Comedy,5.9,906520,Steven Spielberg,"Actor 123, Actor 15",274939428,175
+Movie 865,2020,Horror,8.9,3080102,Clint Eastwood,"Actor 181, Actor 177, Actor 107",182726478,149
+Movie 866,2005,Music,9.4,4960839,Steven Spielberg,"Actor 110, Actor 51",117983953,158
+Movie 867,2002,Sport,9.0,3406171,Martin Scorsese,"Actor 193, Actor 114, Actor 148",15129615,82
+Movie 868,1981,Romance,5.7,3715526,Peter Jackson,"Actor 33, Actor 97, Actor 69, Actor 7, Actor 133",291765255,207
+Movie 869,1986,History,7.2,4987767,Peter Jackson,"Actor 137, Actor 154, Actor 120, Actor 91, Actor 156",48080339,103
+Movie 870,1971,Drama,8.0,2523614,Francis Ford Coppola,"Actor 44, Actor 8, Actor 26, Actor 130",4043026,81
+Movie 871,1987,Sci-Fi,5.6,3864932,Martin Scorsese,"Actor 155, Actor 116, Actor 16, Actor 56, Actor 77",299065888,138
+Movie 872,1987,Sci-Fi,7.4,3380898,Clint Eastwood,"Actor 89, Actor 50, Actor 152, Actor 14, Actor 154",159186022,97
+Movie 873,2021,Drama,6.1,4004488,Martin Scorsese,"Actor 90, Actor 49, Actor 106",162540576,158
+Movie 874,2010,Adventure,6.7,3088173,Joss Whedon,"Actor 157, Actor 70",88706544,200
+Movie 875,1994,Family,5.2,2124157,Wes Anderson,"Actor 7, Actor 42, Actor 190, Actor 147",136529448,191
+Movie 876,1971,Crime,6.7,4073020,Ron Howard,"Actor 61, Actor 174, Actor 34, Actor 133, Actor 65",287927195,183
+Movie 877,1978,Sci-Fi,7.7,1376607,Ridley Scott,"Actor 89, Actor 29, Actor 96",37576026,216
+Movie 878,2008,Fantasy,5.7,2845060,Peter Jackson,"Actor 51, Actor 124",148408872,88
+Movie 879,2014,History,6.9,1199767,David Fincher,"Actor 101, Actor 46, Actor 104",72233389,142
+Movie 880,2017,Documentary,5.2,1279444,Christopher Nolan,"Actor 100, Actor 11, Actor 183, Actor 88",177472373,120
+Movie 881,2025,Western,7.4,4454941,Ridley Scott,"Actor 119, Actor 58, Actor 151",95139150,173
+Movie 882,1983,Sport,6.6,1154893,Quentin Tarantino,"Actor 89, Actor 57, Actor 39",119891692,193
+Movie 883,1999,War,6.9,2059957,Tim Burton,"Actor 13, Actor 141, Actor 37, Actor 177, Actor 175",239410467,103
+Movie 884,1999,Mystery,8.1,1608812,Tim Burton,"Actor 5, Actor 94, Actor 65, Actor 107, Actor 28",66390998,100
+Movie 885,1974,Fantasy,8.3,2110800,Wes Anderson,"Actor 85, Actor 182, Actor 69",195510500,128
+Movie 886,2004,Documentary,6.4,1835357,Steven Spielberg,"Actor 18, Actor 16, Actor 111, Actor 157",217573909,202
+Movie 887,1989,Drama,5.2,3106922,Joss Whedon,"Actor 183, Actor 175, Actor 172, Actor 40, Actor 121",193028183,145
+Movie 888,1975,Sci-Fi,5.7,3692218,Peter Jackson,"Actor 153, Actor 144",252774361,217
+Movie 889,2007,Music,9.3,4176922,Steven Spielberg,"Actor 115, Actor 6, Actor 191",166966426,205
+Movie 890,1979,Crime,6.9,4090764,Ron Howard,"Actor 37, Actor 67, Actor 13, Actor 78",55793969,84
+Movie 891,2011,Sport,6.4,2182575,David Fincher,"Actor 89, Actor 63",95167864,162
+Movie 892,1978,Sci-Fi,7.5,2884797,Ron Howard,"Actor 80, Actor 26, Actor 25, Actor 196, Actor 167",45117291,128
+Movie 893,2015,History,8.1,3789527,Tim Burton,"Actor 11, Actor 83, Actor 78, Actor 135",11270400,202
+Movie 894,1988,Music,6.3,841310,Joss Whedon,"Actor 111, Actor 15, Actor 35, Actor 181",137097929,95
+Movie 895,2019,History,6.7,4129871,David Fincher,"Actor 90, Actor 129, Actor 166, Actor 8, Actor 102",13073539,108
+Movie 896,1979,Sport,8.5,4295416,Joss Whedon,"Actor 23, Actor 171",121469650,151
+Movie 897,1991,Documentary,8.4,1357659,Francis Ford Coppola,"Actor 43, Actor 62",276093828,88
+Movie 898,1979,War,8.0,3798919,Guy Ritchie,"Actor 180, Actor 196, Actor 103, Actor 5",27710371,218
+Movie 899,2024,Documentary,6.0,89866,Guy Ritchie,"Actor 154, Actor 81, Actor 185, Actor 43, Actor 174",7737482,165
+Movie 900,1973,War,5.1,1227304,Ridley Scott,"Actor 151, Actor 59, Actor 53, Actor 10, Actor 194",56266835,154
+Movie 901,1978,Sci-Fi,5.7,2044351,Clint Eastwood,"Actor 155, Actor 159, Actor 99",133850475,179
+Movie 902,1992,Family,8.1,633520,David Fincher,"Actor 140, Actor 102, Actor 55, Actor 25, Actor 200",297421525,136
+Movie 903,2000,Action,5.1,1203039,David Fincher,"Actor 178, Actor 28, Actor 108, Actor 75",145750731,114
+Movie 904,2002,Action,6.9,2750757,Christopher Nolan,"Actor 107, Actor 103, Actor 137, Actor 8, Actor 81",188608471,136
+Movie 905,1999,Action,7.6,4948045,Ron Howard,"Actor 198, Actor 2",186151893,173
+Movie 906,2007,Comedy,8.8,4335618,Ridley Scott,"Actor 53, Actor 150, Actor 37, Actor 2",206109124,83
+Movie 907,1976,Sci-Fi,6.0,1114613,Guy Ritchie,"Actor 34, Actor 41",157337136,177
+Movie 908,1985,Music,5.7,924174,Peter Jackson,"Actor 44, Actor 98, Actor 118",196777294,199
+Movie 909,2013,Family,8.1,2728492,Ron Howard,"Actor 64, Actor 153",140106150,125
+Movie 910,2001,Animation,6.0,2250994,Quentin Tarantino,"Actor 63, Actor 196",100649797,128
+Movie 911,2009,War,6.6,4016727,Martin Scorsese,"Actor 2, Actor 40, Actor 15",291427175,199
+Movie 912,2024,Mystery,8.3,2916271,Christopher Nolan,"Actor 165, Actor 138, Actor 188",258182805,126
+Movie 913,1972,Fantasy,6.7,4544163,David Fincher,"Actor 163, Actor 117, Actor 31, Actor 104, Actor 24",234432227,193
+Movie 914,1996,Sci-Fi,6.0,920176,Joss Whedon,"Actor 143, Actor 199, Actor 108, Actor 65, Actor 191",2608898,146
+Movie 915,1980,Fantasy,6.4,1203385,Tim Burton,"Actor 90, Actor 175",258093772,175
+Movie 916,1971,Comedy,9.3,1862286,Christopher Nolan,"Actor 175, Actor 40, Actor 107, Actor 104, Actor 27",285212145,134
+Movie 917,2015,Comedy,7.8,904897,Tim Burton,"Actor 101, Actor 18, Actor 178",277752778,181
+Movie 918,1986,Family,8.8,4154707,Martin Scorsese,"Actor 191, Actor 178, Actor 10, Actor 145",54185422,209
+Movie 919,1987,Adventure,5.8,2574440,Ridley Scott,"Actor 99, Actor 60, Actor 16, Actor 34, Actor 28",73520443,185
+Movie 920,1990,Romance,9.2,4969460,David Fincher,"Actor 195, Actor 131, Actor 110, Actor 39",89032185,116
+Movie 921,1980,Crime,6.0,716715,Tim Burton,"Actor 79, Actor 109, Actor 166, Actor 41",227025778,202
+Movie 922,1997,Drama,8.7,1059642,Martin Scorsese,"Actor 198, Actor 161",24192520,116
+Movie 923,1972,Drama,5.2,3513200,Quentin Tarantino,"Actor 194, Actor 64",255257970,134
+Movie 924,1999,Sport,5.5,575877,Wes Anderson,"Actor 156, Actor 89, Actor 106",185219386,188
+Movie 925,2003,History,8.4,583158,Peter Jackson,"Actor 92, Actor 84, Actor 170, Actor 53",174222865,208
+Movie 926,2008,Action,9.3,149212,Steven Spielberg,"Actor 151, Actor 140, Actor 38, Actor 67, Actor 28",127580378,151
+Movie 927,2002,Documentary,6.9,4101355,Guy Ritchie,"Actor 126, Actor 69, Actor 152",121453433,163
+Movie 928,2011,Horror,7.0,2931930,Clint Eastwood,"Actor 115, Actor 65, Actor 20, Actor 45, Actor 82",62589831,198
+Movie 929,2020,Romance,6.9,907080,Martin Scorsese,"Actor 169, Actor 62, Actor 107, Actor 90",125213292,95
+Movie 930,2007,Adventure,5.2,3955683,Wes Anderson,"Actor 13, Actor 142, Actor 159, Actor 93",1493637,105
+Movie 931,1980,Mystery,6.1,4276290,Martin Scorsese,"Actor 148, Actor 53, Actor 102",220641929,208
+Movie 932,1973,Horror,5.1,674435,Martin Scorsese,"Actor 19, Actor 181",73128151,90
+Movie 933,2002,Documentary,6.9,4020842,Peter Jackson,"Actor 65, Actor 2",152490080,172
+Movie 934,1999,Drama,5.7,4948175,James Cameron,"Actor 73, Actor 153, Actor 15, Actor 5, Actor 59",269038241,214
+Movie 935,1998,Mystery,6.7,3503720,Ron Howard,"Actor 152, Actor 99",163990647,193
+Movie 936,2008,Horror,6.6,1944798,David Fincher,"Actor 123, Actor 98",192669664,186
+Movie 937,1993,Adventure,5.3,3945210,Martin Scorsese,"Actor 82, Actor 92, Actor 66, Actor 107",149475073,214
+Movie 938,2014,Romance,5.2,1716616,Joss Whedon,"Actor 39, Actor 111, Actor 61, Actor 26",224558558,161
+Movie 939,2013,Animation,5.3,3466260,Joss Whedon,"Actor 54, Actor 120, Actor 117",172722131,207
+Movie 940,2015,Drama,6.8,4178596,Ridley Scott,"Actor 9, Actor 170, Actor 84",211972233,163
+Movie 941,1996,Adventure,8.6,1875634,Peter Jackson,"Actor 86, Actor 55, Actor 146, Actor 171",38043047,146
+Movie 942,2018,Documentary,5.2,2181998,Tim Burton,"Actor 137, Actor 88, Actor 44, Actor 81, Actor 117",250372309,109
+Movie 943,2000,Drama,5.5,1986170,Joss Whedon,"Actor 140, Actor 10, Actor 157",49495833,212
+Movie 944,2017,Animation,7.0,611075,Joss Whedon,"Actor 64, Actor 157, Actor 21",192597106,182
+Movie 945,1992,Mystery,8.8,1720608,Clint Eastwood,"Actor 135, Actor 25, Actor 1",88417659,195
+Movie 946,2025,Comedy,8.6,3330725,Tim Burton,"Actor 40, Actor 82, Actor 58",10220205,177
+Movie 947,1980,Action,9.4,1599153,Ron Howard,"Actor 9, Actor 95, Actor 67, Actor 161, Actor 74",232597243,121
+Movie 948,1981,Crime,7.4,4846017,Ron Howard,"Actor 37, Actor 104, Actor 97, Actor 136, Actor 4",289170540,189
+Movie 949,2006,Music,7.4,49642,Clint Eastwood,"Actor 129, Actor 93",116679577,112
+Movie 950,1996,Drama,5.8,4917785,Joss Whedon,"Actor 159, Actor 13, Actor 105",82334344,117
+Movie 951,2005,Action,7.6,4951685,Ridley Scott,"Actor 114, Actor 1, Actor 26",116960681,180
+Movie 952,2010,War,5.2,2862792,Ridley Scott,"Actor 181, Actor 184, Actor 155, Actor 166, Actor 84",217372982,88
+Movie 953,1996,Mystery,6.6,2304802,David Fincher,"Actor 60, Actor 152, Actor 82, Actor 27",264226011,91
+Movie 954,1992,Documentary,9.2,735166,Tim Burton,"Actor 21, Actor 188, Actor 160",43994154,92
+Movie 955,1971,Mystery,5.3,796551,Quentin Tarantino,"Actor 94, Actor 118, Actor 45",128034200,177
+Movie 956,1974,Music,6.5,2793774,David Fincher,"Actor 135, Actor 13",52408833,139
+Movie 957,2004,Sport,6.5,4837925,Guy Ritchie,"Actor 169, Actor 189, Actor 22, Actor 38, Actor 198",55609365,168
+Movie 958,2017,Action,8.0,3066791,Martin Scorsese,"Actor 89, Actor 109, Actor 66",45188892,84
+Movie 959,2012,Mystery,5.8,1684502,Clint Eastwood,"Actor 6, Actor 126, Actor 42, Actor 95",260217573,139
+Movie 960,2014,Animation,5.9,4094293,Tim Burton,"Actor 141, Actor 147, Actor 134, Actor 172, Actor 42",228060909,141
+Movie 961,2011,Drama,5.7,1897097,Joss Whedon,"Actor 88, Actor 79",235654689,186
+Movie 962,1982,Adventure,5.5,349041,Joss Whedon,"Actor 134, Actor 62, Actor 26",239146359,136
+Movie 963,2012,War,5.7,3520876,Tim Burton,"Actor 62, Actor 1, Actor 146",267832043,178
+Movie 964,1972,Adventure,6.1,3701950,Joss Whedon,"Actor 33, Actor 118, Actor 128, Actor 182",218083294,127
+Movie 965,2018,Adventure,9.4,1937682,James Cameron,"Actor 27, Actor 15, Actor 113, Actor 44, Actor 48",274156006,127
+Movie 966,2015,Western,6.5,1670101,Francis Ford Coppola,"Actor 199, Actor 150, Actor 159, Actor 118, Actor 7",258285080,186
+Movie 967,2011,Thriller,7.0,1987649,Martin Scorsese,"Actor 110, Actor 55, Actor 64",109154128,180
+Movie 968,2011,Crime,6.6,4964875,Christopher Nolan,"Actor 192, Actor 71, Actor 88, Actor 155, Actor 60",3832736,201
+Movie 969,2025,War,8.5,2973625,Clint Eastwood,"Actor 112, Actor 171",178923497,205
+Movie 970,1992,History,8.4,651632,Ridley Scott,"Actor 43, Actor 107, Actor 56, Actor 192",93741998,184
+Movie 971,1983,Sci-Fi,6.4,236715,Francis Ford Coppola,"Actor 161, Actor 68, Actor 118, Actor 192, Actor 9",6229961,211
+Movie 972,1974,Comedy,8.5,2235624,Wes Anderson,"Actor 52, Actor 173, Actor 47, Actor 196, Actor 90",163480991,180
+Movie 973,2018,Comedy,6.4,2833158,Clint Eastwood,"Actor 173, Actor 194, Actor 165, Actor 62",128240761,137
+Movie 974,1994,Family,6.3,812702,Steven Spielberg,"Actor 87, Actor 84",136795770,216
+Movie 975,2024,Family,5.7,3117554,Ron Howard,"Actor 195, Actor 97",35728102,156
+Movie 976,2010,Sci-Fi,5.1,4294009,Ron Howard,"Actor 188, Actor 87, Actor 29",213964041,110
+Movie 977,1985,Action,8.9,1601407,David Fincher,"Actor 150, Actor 25, Actor 158, Actor 32",78064175,216
+Movie 978,2023,Sci-Fi,7.5,75167,Joss Whedon,"Actor 45, Actor 48",277689771,106
+Movie 979,2011,Crime,6.0,3522832,Guy Ritchie,"Actor 185, Actor 91",74806652,94
+Movie 980,1994,Music,5.4,4631846,Ron Howard,"Actor 39, Actor 1, Actor 82, Actor 119",93895774,155
+Movie 981,1997,Comedy,8.5,106550,Martin Scorsese,"Actor 99, Actor 106, Actor 131, Actor 6, Actor 169",121357294,112
+Movie 982,2021,Crime,8.7,3857661,David Fincher,"Actor 77, Actor 29, Actor 19, Actor 81, Actor 132",26986656,220
+Movie 983,2006,Mystery,7.2,459858,Christopher Nolan,"Actor 72, Actor 47, Actor 120, Actor 185",237118738,157
+Movie 984,2005,Action,7.0,1446292,Ridley Scott,"Actor 130, Actor 44, Actor 177, Actor 67, Actor 167",83074979,103
+Movie 985,1982,Action,5.7,2239865,Ridley Scott,"Actor 180, Actor 125, Actor 99, Actor 97",128153411,168
+Movie 986,1997,Thriller,8.9,1853823,Francis Ford Coppola,"Actor 101, Actor 76, Actor 105, Actor 171, Actor 86",196161391,156
+Movie 987,1980,Comedy,8.2,914238,Tim Burton,"Actor 80, Actor 190, Actor 126, Actor 156, Actor 28",97093736,123
+Movie 988,2009,Adventure,7.3,1056586,Tim Burton,"Actor 104, Actor 149",5609436,213
+Movie 989,1993,Drama,6.4,1750901,Peter Jackson,"Actor 142, Actor 188, Actor 145, Actor 196, Actor 50",10503245,134
+Movie 990,1971,Horror,8.3,3233379,Steven Spielberg,"Actor 48, Actor 175, Actor 182",275075297,177
+Movie 991,2023,Drama,5.2,4136387,Tim Burton,"Actor 77, Actor 168, Actor 177, Actor 114, Actor 53",88734468,89
+Movie 992,2009,Fantasy,9.2,4969039,Peter Jackson,"Actor 173, Actor 44, Actor 27, Actor 154, Actor 130",214306054,165
+Movie 993,1989,Music,8.2,4199766,Ron Howard,"Actor 193, Actor 46",278987727,135
+Movie 994,2010,Horror,5.2,911438,Ridley Scott,"Actor 104, Actor 94",248266626,182
+Movie 995,2011,History,8.9,4844679,Peter Jackson,"Actor 181, Actor 51, Actor 119, Actor 115",236068535,184
+Movie 996,1970,Drama,8.3,2144739,Ridley Scott,"Actor 97, Actor 112, Actor 103, Actor 94",37079534,177
+Movie 997,1970,Action,6.8,462220,Joss Whedon,"Actor 93, Actor 1",279641970,200
+Movie 998,1982,Crime,9.4,4653647,Joss Whedon,"Actor 160, Actor 195",226243579,179
+Movie 999,2015,Western,8.3,651545,Steven Spielberg,"Actor 120, Actor 159, Actor 96, Actor 127",77652466,111
+Movie 1000,2017,Romance,8.0,174870,Ridley Scott,"Actor 106, Actor 37, Actor 153, Actor 83, Actor 121",245338303,212
