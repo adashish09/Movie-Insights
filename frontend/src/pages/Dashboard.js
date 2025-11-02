@@ -177,12 +177,21 @@ const Dashboard = () => {
         </Box>
 
         {/* Feature Cards */}
-        <Grid container spacing={4} sx={{ mb: 8 }}>
+        <Grid 
+          container 
+          spacing={4} 
+          alignItems="stretch" 
+          sx={{ 
+            mb: 8,
+            flexWrap: { xs: 'wrap', md: 'nowrap' }
+          }}
+        >
           {features.map((feature, index) => (
-            <Grid item xs={12} md={4} key={index}>
+            <Grid item xs={12} md={4} lg={4} xl={4} key={index} sx={{ display: 'flex' }}>
               <Card 
                 sx={{ 
                   height: '100%',
+                  width: '100%',
                   display: 'flex',
                   flexDirection: 'column',
                   backgroundColor: 'background.paper',
@@ -231,7 +240,7 @@ const Dashboard = () => {
 
         {/* Stats Section */}
         <Paper sx={{ p: 4, mb: 8, border: theme => `1px solid ${theme.palette.divider}`, borderRadius: 4 }}>
-          <Grid container spacing={4}>
+          <Grid container spacing={4} justifyContent={'space-around'}>
             <Grid item xs={12} md={4}>
               <Box sx={{ textAlign: 'center' }}>
                 <Typography variant="h3" sx={{ color: '#6EE7B7', fontWeight: 700 }}>
@@ -266,7 +275,7 @@ const Dashboard = () => {
         </Paper>
 
         {/* Charts Row */}
-        <Grid container spacing={3} sx={{ mb: 6 }}>
+        <Grid container spacing={3} sx={{ mb: 6 }} justifyContent={'space-around'}>
           <Grid item xs={12} md={6}>
             <Paper sx={{ p: 3, height: '100%', border: theme => `1px solid ${theme.palette.divider}` }}>
               <Box sx={{ display: 'flex', alignItems: 'center', mb: 2, gap: 1 }}>
